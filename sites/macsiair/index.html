@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MACSiAIR | Mini split, air exchanger, duct and dryer vent cleaning in Saint John, NB (demo redesign v7)</title>
+<meta name="description" content="Mini split, heat pump, PTAC, air exchanger, air duct, dryer vent and bathroom vent cleaning for homes and businesses in Saint John, NB.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --char:#151719; --char-2:#202326; --paper:#f1f0ea; --sheet:#fbfaf6; --ink:#151719; --muted:#5d625f; --line:#d5d3c8;
+  --lime:#c4ef4a; --lime-d:#a9d42e; --cyan:#5fd1e6;
+  --sans:"IBM Plex Sans",system-ui,sans-serif; --cond:"IBM Plex Sans Condensed","IBM Plex Sans",sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --w:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+h1,h2,h3{font-family:var(--cond);font-weight:700;line-height:1.02;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h3{font-size:22px}
+p{margin:0 0 1em}
+.mono{font-family:var(--mono);font-size:13px;letter-spacing:.02em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 22px;border-radius:3px;font:600 16px/1 var(--sans);text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn-lime{background:var(--lime);color:var(--char)}.btn-lime:hover{background:var(--lime-d)}
+.btn-out{border-color:currentColor}.btn-out:hover{background:rgba(255,255,255,.08)}
+
+header.site{position:sticky;top:0;z-index:20;background:var(--char);color:#eee;border-bottom:1px solid #2c3033}
+.bar{display:flex;align-items:center;gap:28px;height:66px}
+.brand img{height:40px;width:auto}
+nav.main{display:flex;gap:22px;margin-left:auto;font-size:15px}
+nav.main a{text-decoration:none;color:#b8bdb9}nav.main a:hover{color:#fff}
+.bar .tel{font-family:var(--mono);font-weight:600;text-decoration:none;color:var(--lime)}
+.bar .btn{padding:11px 16px;font-size:15px}
+
+/* hero */
+.hero{background:var(--char);color:#e9ebe8;padding:64px 0 0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.hero .loc{color:var(--lime);margin-bottom:18px}
+.hero h1{font-size:clamp(48px,7.2vw,92px);color:#fff}
+.hero h1 span{display:block}
+.hero h1 span:nth-child(2){color:var(--cyan)}
+.hero h1 span:nth-child(3){color:var(--lime)}
+.hero .lede{font-size:19px;max-width:30em;margin:26px 0 30px;color:#c9cdca}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.rating{display:flex;align-items:center;gap:14px;margin-top:28px;color:#c9cdca;font-size:15px}
+.rating .stars{color:var(--lime);letter-spacing:2px;font-size:18px}
+.rating b{color:#fff}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:10px;transform:translateY(24px)}
+.mosaic img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:top;border-radius:3px}
+.mosaic img:first-child{grid-column:1/-1;aspect-ratio:16/10}
+.hero-foot{margin-top:56px;border-top:1px solid #2c3033;display:grid;grid-template-columns:repeat(3,1fr)}
+.hero-foot div{padding:18px 0;color:#aab0ac}
+.hero-foot div b{color:#fff;font-family:var(--sans);font-size:15px;display:block;letter-spacing:0}
+.hero-foot div+div{border-left:1px solid #2c3033;padding-left:24px}
+
+section{padding:88px 0}
+
+/* services */
+.svc-head{display:flex;justify-content:space-between;gap:32px;align-items:end;flex-wrap:wrap;margin-bottom:36px}
+.svc-head p{max-width:30em;margin:0;color:var(--muted)}
+.grid6{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 24px}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border-radius:3px;background:#ddd}
+.card .tag{display:block;margin:14px 0 6px;color:var(--muted)}
+.card h3{margin-bottom:6px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+
+/* report */
+.report-sec{background:var(--char-2);color:#dfe2df}
+.report-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.report-sec h2{color:#fff;margin:10px 0 18px}
+.report-sec .k{color:var(--lime)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.badges span{border:1px solid #474c4f;padding:6px 10px;border-radius:2px}
+.sheet{background:var(--sheet);color:var(--ink);border-radius:3px;padding:30px;font-family:var(--mono);font-size:14.5px;box-shadow:0 1px 0 #000}
+.sheet-head{display:flex;justify-content:space-between;gap:16px;border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:6px}
+.sheet-head strong{font-family:var(--cond);font-size:22px}
+.sheet ol{list-style:none;padding:0;margin:0;counter-reset:r}
+.sheet li{counter-increment:r;display:grid;grid-template-columns:28px 1fr 22px;gap:10px;padding:14px 0;border-bottom:1px dashed var(--line);align-items:start}
+.sheet li::before{content:counter(r,decimal-leading-zero);color:var(--muted)}
+.sheet li::after{content:"";width:18px;height:18px;border:1.5px solid var(--ink);border-radius:2px;background:var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23151719' stroke-width='3'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}
+.sheet .sign{display:flex;justify-content:space-between;margin-top:18px;color:var(--muted);font-size:13px}
+
+/* how */
+.how ol{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:h}
+.how li{counter-increment:h;border-top:3px solid var(--ink);padding-top:16px}
+.how li::before{content:"0" counter(h);font:600 14px var(--mono);color:var(--muted);display:block;margin-bottom:10px}
+.how h3{margin-bottom:6px}
+.how p{color:var(--muted);margin:0;font-size:16px}
+
+/* area + faq */
+.area{padding-top:0}
+.area-box{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;border:2px solid var(--ink);border-radius:3px;padding:32px;background:var(--sheet)}
+.area-box p{margin:10px 0 0;color:var(--muted)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips span{background:var(--ink);color:#fff;padding:8px 14px;border-radius:2px;font-weight:600;font-size:15px}
+.faq{padding-top:0}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font:700 20px/1.3 var(--cond);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--mono)}
+details[open] summary::after{content:"−"}
+details p{margin:12px 0 0;color:var(--muted)}
+
+/* quote */
+.quote{background:var(--char);color:#dfe2df}
+.quote-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.quote h2{color:#fff;margin-bottom:14px}
+.quote .ph{display:block;font:600 36px/1 var(--mono);color:var(--lime);text-decoration:none;margin:22px 0 8px}
+.mascot{display:flex;gap:16px;align-items:center;margin-top:34px;color:#aab0ac;font-size:15px}
+.mascot img{width:96px;height:auto}
+form{background:var(--sheet);color:var(--ink);border-radius:3px;padding:28px;display:grid;gap:16px}
+label{display:flex;flex-direction:column;gap:6px;font:600 13px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.04em}
+input,select,textarea{font:400 16px/1.4 var(--sans);text-transform:none;letter-spacing:0;padding:12px;border:1.5px solid #b8b6ab;border-radius:2px;background:#fff;color:var(--ink)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.demo-note{font:400 12.5px var(--mono);color:var(--muted);margin:0}
+.sent{background:#e8f6c9;padding:14px;margin:0;font-size:15px}
+
+footer.site{padding:56px 0 100px;font-size:15px;color:var(--muted)}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.foot h2{font-size:22px;color:var(--ink);margin-bottom:10px}
+.foot a{display:block;text-decoration:none;color:var(--ink);margin-bottom:4px}
+.legal{padding-top:20px;font-size:13px;max-width:60em}
+.callbar{display:none}
+
+@media (max-width:900px){
+  nav.main,.bar .tel{display:none}.bar .btn{margin-left:auto}
+  .hero-grid,.report-grid,.faq-grid,.quote-grid,.area-box{grid-template-columns:1fr}
+  .mosaic{transform:none}
+  .hero-foot{grid-template-columns:1fr}
+  .hero-foot div+div{border-left:0;border-top:1px solid #2c3033;padding-left:0}
+  .grid6{grid-template-columns:1fr 1fr}
+  .how ol{grid-template-columns:1fr 1fr}
+  .foot{grid-template-columns:1fr}
+  section{padding:64px 0}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--lime);color:var(--char);justify-content:center;padding:14px;font-weight:700;text-decoration:none}
+}
+@media (max-width:520px){.wrap{padding:0 16px}.grid6,.how ol{grid-template-columns:1fr}.sheet{padding:20px 16px}.area-box{padding:22px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="img/logo-200.webp" alt="MACSiAIR" width="200" height="80"></a>
+    <nav class="main" aria-label="Main"><a href="#services">Services</a><a href="#report">Duct cleaning</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#quote">Free quote</a></nav>
+    <a class="tel" href="tel:+15065667008">(506) 566-7008</a>
+    <a class="btn btn-lime" href="tel:+15065667008">Call</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h1" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="loc mono">Saint John, NB · Homes and businesses</p>
+        <h1 id="h1"><span>Cleaner units.</span><span>Cleaner ducts.</span><span>Cleaner air.</span></h1>
+        <p class="lede">We clean mini splits, heat pumps, PTAC units, air exchangers, air ducts, dryer vents and bathroom vents for homes and businesses in Saint John.</p>
+        <div class="actions">
+          <a class="btn btn-lime" href="tel:+15065667008">Call (506) 566-7008</a>
+          <a class="btn btn-out" href="#quote">Request a quote</a>
+        </div>
+        <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><b>5.0 on Google</b>, 92 reviews (Sept 2026)</span></p>
+      </div>
+      <div class="mosaic" aria-hidden="true">
+        <img src="img/mini-800.webp" alt="" width="800" height="800">
+        <img src="img/exchanger-800.webp" alt="" width="800" height="800">
+        <img src="img/duct-800.webp" alt="" width="800" height="800">
+      </div>
+    </div>
+    <div class="hero-foot mono">
+      <div><b>HEPA-filtered vacuums</b>on duct jobs</div>
+      <div><b>A written report</b>at the end of every duct clean</div>
+      <div><b>Six services</b>units to vents</div>
+    </div>
+  </div>
+</section>
+
+<section id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="svc-head">
+      <h2 id="svc-h">Six services for the air in your building</h2>
+      <p>Everything that moves, filters or exhausts air in a home or business, cleaned by one local team.</p>
+    </div>
+    <div class="grid6">
+      <article class="card"><img src="img/mini-800.webp" alt="Mini split heat pump on a kitchen wall" width="800" height="800" loading="lazy"><span class="tag mono">01 / Units</span><h3>Mini split and heat pump cleaning</h3><p>Housing removed, coil, blower and filter cleaned, then a performance check.</p></article>
+      <article class="card"><img src="img/ptac-800.webp" alt="PTAC unit under a window" width="800" height="800" loading="lazy"><span class="tag mono">02 / Units</span><h3>PTAC and ceiling cassette units</h3><p>The same careful clean for PTAC units and ceiling cassettes.</p></article>
+      <article class="card"><img src="img/exchanger-800.webp" alt="Air exchanger unit with ducting" width="800" height="800" loading="lazy"><span class="tag mono">03 / Air exchangers</span><h3>Air exchanger cleaning</h3><p>Exchanger box and filters deep cleaned, intake and exhaust ducting cleared of dust, mould and debris, and the box disinfected.</p></article>
+      <article class="card"><img src="img/duct-800.webp" alt="Floor air register" width="800" height="800" loading="lazy"><span class="tag mono">04 / Ducts</span><h3>Residential air duct cleaning</h3><p>Duct system inspected and explained first, registers removed, dust loosened and vacuumed from the duct walls.</p></article>
+      <article class="card"><img src="img/dryer-446.webp" alt="Dryer and vent hose" width="446" height="446" loading="lazy"><span class="tag mono">05 / Vents</span><h3>Dryer vent cleaning</h3><p>Lint and blockages removed along the whole run, then checked for damage before reassembly.</p></article>
+      <article class="card"><img src="img/bath-446.webp" alt="Bathroom ceiling vent fan" width="446" height="446" loading="lazy"><span class="tag mono">06 / Vents</span><h3>Bathroom vent cleaning</h3><p>Dust and debris cleared from the bathroom fan and ductwork, and airflow checked afterwards.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="report" class="report-sec" aria-labelledby="rep-h">
+  <div class="wrap report-grid">
+    <div>
+      <p class="mono k">Duct cleaning, explained</p>
+      <h2 id="rep-h">A duct clean you can follow step by step</h2>
+      <p>We walk you through the job before it starts, and leave you with a written summary when it is done.</p>
+      <div class="badges mono"><span>Metal-safe solutions</span><span>HEPA-filtered</span><span>Homes and businesses</span></div>
+    </div>
+    <div class="sheet" aria-label="What happens on a duct cleaning job">
+      <div class="sheet-head"><strong>Duct cleaning job</strong><span>MACSiAIR · Saint John</span></div>
+      <ol>
+        <li>Inspect the duct system and explain the plan</li>
+        <li>Remove registers, then loosen dust with agitation tools</li>
+        <li>Capture it with HEPA-filtered vacuums</li>
+        <li>Reassemble, tidy up and send a detailed report</li>
+      </ol>
+      <div class="sign"><span>Report sent to customer</span><span>Follow-up advice included</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <h2 id="how-h">From first call to fresh air</h2>
+    <ol>
+      <li><h3>Call or request a quote</h3><p>Tell us which units, ducts or vents need cleaning.</p></li>
+      <li><h3>We look first</h3><p>The technician inspects the system and explains the plan before starting.</p></li>
+      <li><h3>We clean it properly</h3><p>Equipment and ductwork are cleaned with the right tools and solutions.</p></li>
+      <li><h3>You get the summary</h3><p>Duct jobs finish with a detailed report and any follow-up advice.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="area" aria-labelledby="area-h">
+  <div class="wrap">
+    <div class="area-box">
+      <div><h2 id="area-h">Saint John, New Brunswick</h2><p>We are based in Saint John. Ask about service outside the city when you call.</p></div>
+      <div class="chips"><span>Homes</span><span>Businesses</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <h2 id="faq-h">Questions</h2>
+    <div>
+      <details><summary>What can MACSiAIR clean?</summary><p>Mini splits, heat pumps, ceiling cassettes and PTAC units, air exchangers, residential air ducts, dryer vents and bathroom vents.</p></details>
+      <details><summary>What happens during a duct cleaning?</summary><p>The technician inspects the system and explains the plan, removes registers, loosens dust with agitation tools and captures it with HEPA-filtered vacuums, then reassembles and provides a detailed report.</p></details>
+      <details><summary>Is it only for homes?</summary><p>We serve both homes and businesses. Ask about commercial spaces when you call.</p></details>
+      <details><summary>How do I get a price?</summary><p>Call (506) 566-7008 or send a quote request. This demo form does not send anything.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="quote" class="quote" aria-labelledby="q-h">
+  <div class="wrap quote-grid">
+    <div>
+      <h2 id="q-h">Ready for cleaner air?</h2>
+      <p>Call, or send a quote request.</p>
+      <a class="ph" href="tel:+15065667008">(506) 566-7008</a>
+      <p class="mono">Based in Saint John, NB.</p>
+      <div class="mascot"><img src="img/mascot-cut.webp" alt="Our cartoon technician in a respirator mask" width="300" height="300" loading="lazy"><span>Our technician, ready for the dusty part.</span></div>
+    </div>
+    <form id="qform" novalidate>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>What do you need?<select name="need"><option>Mini split or heat pump cleaning</option><option>Air exchanger cleaning</option><option>Air duct cleaning</option><option>Dryer vent cleaning</option><option>Bathroom vent cleaning</option><option>Not sure yet</option></select></label>
+      <label>Anything we should know? (optional)<textarea name="msg" rows="4"></textarea></label>
+      <button class="btn btn-lime" type="submit">Send quote request</button>
+      <p class="demo-note">Demo form: nothing is sent or stored.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div><h2>MACSiAIR</h2><p>Saint John, New Brunswick</p></div>
+      <div><h2>Contact</h2><a href="tel:+15065667008">(506) 566-7008</a><a href="mailto:info@macsiair.ca">info@macsiair.ca</a></div>
+      <div><h2>Jump to</h2><a href="#services">Services</a><a href="#how">How it works</a><a href="#quote">Free quote</a></div>
+    </div>
+    <div class="legal">
+      <p><strong>Demo redesign preview. Not affiliated with MACSiAIR.</strong></p>
+      <p>Facts and photos come from macsiair.ca (home page) and public listings (Google figures, Sept 2026). Photos are the company's own, shown here for this preview only.</p>
+    </div>
+  </div>
+</footer>
+<a class="callbar" href="tel:+15065667008">Call (506) 566-7008</a>
+<script>
+document.getElementById('qform').addEventListener('submit',function(e){e.preventDefault();if(this.querySelector('.sent'))return;var p=document.createElement('p');p.className='sent';p.setAttribute('role','status');p.textContent='Thank you, this is a demo. On the real site, this is where the quote request would go. Nothing was sent.';this.appendChild(p);});
+</script>
+</body>
+</html>

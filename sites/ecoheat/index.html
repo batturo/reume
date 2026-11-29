@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ecoheat | Heat pump financing from $39 a month in Saint John, Rothesay and St. John's NL (demo redesign v7)</title>
+<meta name="description" content="Heat pump financing from $39 a month, taxes in. 12 year parts and labour warranty. Saint John, Rothesay and St. John's, NL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f5f0e6; --card:#fffdf8; --ink:#1d2620; --muted:#5a6359; --line:#d9d0bf;
+  --forest:#21402e; --forest-2:#2d5640; --ember:#b8461f; --ember-ink:#fff;
+  --serif:"Newsreader",Georgia,serif; --sans:"Public Sans",system-ui,sans-serif;
+  --w:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:22px}
+p{margin:0 0 1em}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 20px;border-radius:4px;font:600 16px/1 var(--sans);text-decoration:none;border:2px solid transparent}
+.btn-primary{background:var(--ember);color:var(--ember-ink)}
+.btn-primary:hover{background:#9c3a18}
+.btn-ghost{border-color:var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--paper)}
+.btn svg{width:18px;height:18px}
+
+/* strip + header */
+.strip{background:var(--forest);color:#efe8d8;font-size:15px;text-align:center;padding:8px 16px}
+.strip a{color:#fff;font-weight:600}
+header.site{position:sticky;top:0;z-index:20;background:rgba(245,240,230,.96);border-bottom:1px solid var(--line);backdrop-filter:saturate(1.2) blur(6px)}
+.bar{display:flex;align-items:center;gap:28px;height:68px}
+.brand{display:flex;align-items:center;gap:8px;font:600 24px/1 var(--serif);text-decoration:none;color:var(--forest)}
+.brand svg{width:22px;height:22px;color:var(--ember)}
+nav.main{display:flex;gap:22px;margin-left:auto;font-size:15px}
+nav.main a{text-decoration:none;color:var(--muted)}nav.main a:hover{color:var(--ink)}
+.bar .tel{font-weight:700;text-decoration:none;white-space:nowrap}
+.bar .btn{padding:11px 16px;font-size:15px}
+
+/* hero */
+.hero{padding:64px 0 72px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+.where{font-size:15px;color:var(--muted);margin-bottom:18px}
+.where b{color:var(--forest)}
+.hero h1{font-size:clamp(44px,6.4vw,78px);color:var(--forest)}
+.hero h1 em{font-style:italic;color:var(--ember)}
+.hero .lede{font-size:19px;max-width:30em;margin:22px 0 28px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.nl{margin-top:16px;font-size:15px;color:var(--muted)}
+.nl a{font-weight:600;color:var(--ink)}
+
+.rate{background:var(--card);border:1px solid var(--ink);border-radius:2px;box-shadow:6px 6px 0 var(--forest);padding:26px 26px 20px}
+.rate-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:6px}
+.rate-head strong{font:600 20px/1 var(--serif)}
+.rate-head span{font-size:13px;color:var(--muted)}
+.rate dl{margin:0}
+.rate .row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:baseline;padding:14px 0;border-bottom:1px dashed var(--line)}
+.rate dt{font-weight:600}
+.rate dt small{display:block;font-weight:400;color:var(--muted);font-size:14px}
+.rate dd{margin:0;font:600 34px/1 var(--serif);color:var(--forest);text-align:right}
+.rate dd small{font:500 14px/1 var(--sans);color:var(--muted)}
+.rate .fine{font-size:14px;color:var(--muted);margin:14px 0 0}
+.rate .fine li{margin-bottom:4px}
+.rate ul{padding-left:18px;margin:12px 0 0}
+
+/* offer */
+section{padding:88px 0}
+.offer-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.offer figure{margin:0}
+.offer figure img{border-radius:2px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.offer figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.offer h2{margin:6px 0 20px}
+.kicker{font-size:15px;font-weight:600;color:var(--ember);margin:0}
+.ticks{list-style:none;padding:0;margin:20px 0 28px;display:flex;flex-wrap:wrap;gap:8px 22px;font-weight:600}
+.ticks li::before{content:"✓";color:var(--forest-2);margin-right:8px}
+.caveat{border-left:3px solid var(--ember);padding:4px 0 4px 18px;margin:28px 0 0;color:var(--muted);font-size:16px}
+.caveat strong{color:var(--ink)}
+
+/* services */
+.services{background:var(--forest);color:#ece6d6}
+.services h2{color:#fff}
+.services .intro{display:flex;justify-content:space-between;gap:32px;align-items:end;margin-bottom:44px;flex-wrap:wrap}
+.services .intro p{max-width:28em;margin:0}
+.services .intro a{color:#fff;font-weight:600}
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
+.svc div{padding:22px 0;border-top:1px solid rgba(255,255,255,.18)}
+.svc h3{color:#fff;font-size:21px;margin-bottom:6px}
+.svc p{margin:0;font-size:16px;color:#cfd8cf}
+.svc .lead h3{font-size:26px}
+.svc .lead p{color:#ece6d6}
+
+/* rebates */
+.rebates .top{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-bottom:36px;align-items:end}
+.rebates .top p{margin:0;color:var(--muted)}
+.checked{display:inline-block;font-size:14px;background:var(--card);border:1px solid var(--line);padding:6px 10px;margin-top:14px;color:var(--ink)}
+table.ledger{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line)}
+.ledger caption{text-align:left;font-size:14px;color:var(--muted);padding-bottom:8px}
+.ledger th,.ledger td{text-align:left;vertical-align:top;padding:18px 18px;border-bottom:1px solid var(--line)}
+.ledger thead th{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;background:#efe8da}
+.ledger tbody th{font-weight:400;width:26%}
+.ledger td:nth-of-type(1){width:13%}.ledger td:nth-of-type(2){width:13%}
+.ledger tbody th strong{display:block;font:600 19px/1.25 var(--serif)}
+.ledger tbody th span{font-size:14px;color:var(--muted)}
+.ledger td{font-size:15.5px}
+.ledger td a{font-size:14px;font-weight:600;display:inline-block;margin-top:6px}
+.prov{font-size:13px;font-weight:700;white-space:nowrap}
+.status{display:inline-block;font-size:13px;font-weight:700;padding:3px 8px;border-radius:2px;white-space:nowrap}
+.s-open{background:#dcebdd;color:#1f4a2c}
+.s-wait{background:#f6e3c6;color:#7a4a0c}
+.s-closed{background:#e9dcd6;color:#7c2b14}
+.s-soon{background:#dfe6ef;color:#23405f}
+.rebates .after{margin-top:20px;color:var(--muted);font-size:15px}
+
+/* where */
+.where-sec{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.places{display:grid;grid-template-columns:1.1fr 1fr;gap:0;margin-top:36px;border:1px solid var(--ink)}
+.place{padding:30px}
+.place+.place{border-left:1px solid var(--ink)}
+.place .prov{color:var(--ember)}
+.place h3{margin:6px 0 12px;font-size:28px}
+.place .ph{font:600 26px/1 var(--serif);text-decoration:none;color:var(--forest);display:inline-block;margin-top:8px}
+.place address{font-style:normal}
+.van{display:flex;gap:16px;align-items:center;margin-top:20px;font-size:14px;color:var(--muted)}
+.van img{width:150px;border-radius:2px}
+
+/* steps + reviews */
+.steps{list-style:none;counter-reset:s;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.steps li{counter-increment:s;border-top:2px solid var(--ink);padding-top:16px}
+.steps li::before{content:counter(s);font:600 44px/1 var(--serif);color:var(--ember);display:block;margin-bottom:10px}
+.steps h3{margin-bottom:8px}
+.steps p{color:var(--muted);margin:0}
+.reviews{padding-top:0}
+.quotes{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:24px;margin-top:36px}
+blockquote{margin:0;background:var(--card);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;justify-content:space-between}
+blockquote p{font:500 19px/1.45 var(--serif)}
+blockquote:first-child p{font-size:23px}
+blockquote footer{font-weight:600;font-size:15px}
+.rev-meta{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:20px;font-size:15px;color:var(--muted)}
+.rev-meta a{font-weight:600;color:var(--ink)}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font:600 20px/1.3 var(--serif);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--sans);color:var(--ember)}
+details[open] summary::after{content:"–"}
+details p{margin:12px 0 0;color:var(--muted)}
+
+/* quote */
+.quote{background:var(--forest);color:#ece6d6}
+.quote-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.quote h2{color:#fff;margin-bottom:16px}
+.quote .ph{display:block;font:600 34px/1.1 var(--serif);color:#fff;text-decoration:none;margin-top:18px}
+.quote .ph small{display:block;font:500 14px/1.4 var(--sans);color:#b9c6b9}
+.quote .mail{color:#fff;font-weight:600}
+form{background:var(--card);color:var(--ink);padding:30px;border-radius:2px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+label.full{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:16px;padding:12px;border:1px solid #bdb3a0;border-radius:2px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #e0a23a;outline-offset:2px}
+form .btn{grid-column:1/-1;justify-content:center;cursor:pointer}
+.demo-note{grid-column:1/-1;font-size:13px;color:var(--muted);margin:0}
+.sent{grid-column:1/-1;background:#dcebdd;padding:12px;font-size:15px;margin:0}
+
+footer.site{padding:56px 0 100px;font-size:15px;color:var(--muted)}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.foot h2{font-size:20px;color:var(--ink);margin-bottom:10px}
+.foot a{display:block;text-decoration:none;color:var(--ink);margin-bottom:4px}
+.legal{padding-top:20px;font-size:13px;max-width:60em}
+.callbar{display:none}
+
+@media (max-width:900px){
+  nav.main,.bar .tel{display:none}
+  .bar .btn{margin-left:auto}
+  .hero-grid,.offer-grid,.rebates .top,.faq-grid,.quote-grid,.places{grid-template-columns:1fr}
+  .place+.place{border-left:0;border-top:1px solid var(--ink)}
+  .svc,.quotes,.steps{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr}
+  section{padding:64px 0}
+  .hero{padding:40px 0 56px}
+  .rate{box-shadow:4px 4px 0 var(--forest)}
+  .offer figure img{aspect-ratio:4/3}
+  .ledger thead{display:none}
+  .ledger,.ledger tbody,.ledger tr,.ledger th,.ledger td{display:block;width:100%}
+  .ledger tr{border-bottom:1px solid var(--line);padding:14px 16px}
+  .ledger th,.ledger td{border:0;padding:4px 0}
+  form{grid-template-columns:1fr;padding:22px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--ember);color:#fff;justify-content:center;padding:14px;font-weight:700;text-decoration:none;gap:10px;align-items:center}
+}
+@media (max-width:420px){.wrap{padding:0 16px}.rate{padding:20px 16px}.rate dd{font-size:28px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div class="strip">Ask how you can get a heat pump for free. <a href="#offer">See our offer</a></div>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Ecoheat, home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 4 5 5.5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 .5 1.5 1.5 2 2 2 0-3-1-5 1-8z"/></svg>Ecoheat</a>
+    <nav class="main" aria-label="Main">
+      <a href="#offer">Our offer</a><a href="#services">Services</a><a href="#rebates">Rebates</a><a href="#reviews">Reviews</a><a href="#quote">Free quote</a>
+    </nav>
+    <a class="tel" href="tel:+15068474328">(506) 847-4328</a>
+    <a class="btn btn-primary" href="#quote">Free quote</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="where"><b>Saint John</b>, <b>Rothesay</b> and now <b>St. John’s, NL</b></p>
+      <h1 id="h1">Heat pump financing from <em>$39</em> a month.</h1>
+      <p class="lede">Dual system just $75/mo, taxes in. If you finance, you may be able to get it for free!</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="tel:+15068474328"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (506) 847-4328</a>
+        <a class="btn btn-ghost" href="#quote">Get a free quote</a>
+      </div>
+      <p class="nl">Newfoundland? Call <a href="tel:+17095524328">(709) 552-4328</a></p>
+    </div>
+
+    <aside class="rate" aria-label="Financing at a glance">
+      <div class="rate-head"><strong>Our best offer</strong><span>Taxes in</span></div>
+      <dl>
+        <div class="row"><dt>Single system<small>Financing, per month</small></dt><dd>$39<small>/mo</small></dd></div>
+        <div class="row"><dt>Dual system<small>Financing, per month</small></dt><dd>$75<small>/mo</small></dd></div>
+        <div class="row"><dt>Heat pump warranty<small>Parts and labour, industry leading</small></dt><dd>12<small> yrs</small></dd></div>
+      </dl>
+      <ul class="fine">
+        <li>Licensed and authorized Home Energy professionals</li>
+        <li>We guarantee our designs and our products</li>
+        <li>Daikin heat pumps include yearly maintenance</li>
+        <li>Free quote</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section id="offer" class="offer" aria-labelledby="offer-h">
+  <div class="wrap offer-grid">
+    <figure>
+      <img src="img/display-719.webp" srcset="img/display-420.webp 420w, img/display-719.webp 719w" sizes="(max-width:900px) 100vw, 540px" alt="A heat pump on display in a room with a Daikin plaque on the wall" width="719" height="900" loading="lazy">
+      <figcaption>A heat pump with a protective cover, on display.</figcaption>
+    </figure>
+    <div>
+      <p class="kicker">Heat pump free plan</p>
+      <h2 id="offer-h">Can you really get it free?</h2>
+      <p>Our heat pumps are one of our most popular services because of our experience, and they can save on your heating expenses. If you finance, you may be able to get it for free! Warm up in the winter and cool down in the summer for free by financing your heat pump.</p>
+      <p>Financing is available at just $39/month, or $75/mo for a dual system, taxes in. Our heat pump warranty is 12 years, parts and labour.</p>
+      <ul class="ticks"><li>Toasty in winter</li><li>Cool in summer</li><li>Financing approval available</li></ul>
+      <div class="actions">
+        <a class="btn btn-primary" href="tel:+15068474328">Call (506) 847-4328</a>
+        <a class="btn btn-ghost" href="#quote">Get a free quote</a>
+      </div>
+      <div class="caveat">
+        <p><strong>Why financing can work.</strong> When you improve your home’s heating and cooling, you make yourself more comfortable, add value to your home and lower your energy consumption all at the same time.</p>
+        <p style="margin:0">We can’t give a 100% guarantee that your energy savings will make financing your heat pump a zero-sum game. However, based on the numbers we expect financing to work out so your new heat pump pays for itself in energy savings. Call us to learn more: <a href="tel:+15068474328">(506) 847-4328</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="intro">
+      <h2 id="svc-h">Services for all of your<br>home energy needs</h2>
+      <p>Call us at <a href="tel:+15068474328">(506) 847-4328</a> (NB) or <a href="tel:+17095524328">(709) 552-4328</a> (NL) to ask about any of our specialties.</p>
+    </div>
+    <div class="svc">
+      <div class="lead"><h3>Heat pumps and air conditioning</h3><p>Warm up in the winter and cool down in the summer. We carry several brands with hundreds of designs, including Daikin, and every design is customized for your home.</p></div>
+      <div class="lead"><h3>Back up power and generators</h3><p>Automatic generator systems that start on their own and switch your power back when the grid returns.</p></div>
+      <div><h3>Ventilation and air exchangers</h3><p>Heat recovery ventilators bring fresh air in, exhaust stale air out, and reclaim some of the heat first.</p></div>
+      <div><h3>Solar panels</h3><p>Solar installations as part of a wider plan for your home energy.</p></div>
+      <div><h3>Insulation</h3><p>Insulation upgrades that keep the heat in and the bills down.</p></div>
+      <div><h3>Home renovations and improvements</h3><p>Home improvements, including exterior doors and windows. Pretty much anything short of building a new home from scratch.</p></div>
+      <div><h3>Hot water heaters</h3><p>Water heater options for your home.</p></div>
+      <div><h3>Home automation</h3><p>Smart home options for comfort and control.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="rebates" class="rebates" aria-labelledby="reb-h">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h2 id="reb-h">Programs that can help with the cost</h2>
+        <span class="checked">Checked against official sources on Nov 28, 2026</span>
+      </div>
+      <p>Eligibility and amounts are set by each program, and they change. Please check the official page before you plan around any of them.</p>
+    </div>
+    <table class="ledger">
+      <caption>Rebate and financing programs for New Brunswick, Newfoundland and Labrador, and federal</caption>
+      <thead><tr><th scope="col">Program</th><th scope="col">Where</th><th scope="col">Status</th><th scope="col">What it says</th></tr></thead>
+      <tbody>
+        <tr>
+          <th scope="row"><strong>Total Home Energy Savings Program</strong><span>NB Power</span></th>
+          <td><span class="prov">New Brunswick</span></td>
+          <td><span class="status s-open">Open</span></td>
+          <td>Rebates after you complete recommended upgrades, including heat pump incentives. It starts with a Home Energy Evaluation by a Certified Energy Advisor.<br><a href="https://www.saveenergynb.ca/en/save-energy/residential/total-home-energy-savings-program" target="_blank" rel="noopener">Official program page<span class="skip"> (opens in a new tab)</span></a></td>
+        </tr>
+        <tr>
+          <th scope="row"><strong>Enhanced Energy Savings Program</strong><span>NB Power</span></th>
+          <td><span class="prov">New Brunswick</span></td>
+          <td><span class="status s-wait">Fully subscribed</span></td>
+          <td>Income-qualified upgrades at no cost to eligible homeowners (household income up to $70,000 on the program page). The program says it is fully subscribed for new registrations, with a wait of up to two years.<br><a href="https://www.saveenergynb.ca/en/for-home/enhanced-energy-savings-program/faqs/" target="_blank" rel="noopener">Official program FAQs<span class="skip"> (opens in a new tab)</span></a></td>
+        </tr>
+        <tr>
+          <th scope="row"><strong>TakeCharge Greener Homes Program</strong><span>TakeCharge</span></th>
+          <td><span class="prov">Newfoundland and Labrador</span></td>
+          <td><span class="status s-wait">Filling quickly</span></td>
+          <td>Income-eligible program with a limited number of no-cost heat pumps, heat recovery ventilators, insulation and air sealing upgrades, and home energy assessments. Funding is filling quickly, and applications stay in line for April 2027 funding.<br><a href="https://takechargenl.ca/greenerhomes/" target="_blank" rel="noopener">Official program page<span class="skip"> (opens in a new tab)</span></a></td>
+        </tr>
+        <tr>
+          <th scope="row"><strong>TakeCharge Oil to Electric Incentive Program</strong><span>TakeCharge</span></th>
+          <td><span class="prov">Newfoundland and Labrador</span></td>
+          <td><span class="status s-open">Accepting applications</span></td>
+          <td>For homeowners switching from oil heat to electric. The program page says it is still accepting applications, based on budget availability.<br><a href="https://takechargenl.ca/oiltoelectric/" target="_blank" rel="noopener">Official program page<span class="skip"> (opens in a new tab)</span></a></td>
+        </tr>
+        <tr>
+          <th scope="row"><strong>Newfoundland Power heat pump financing</strong><span>Newfoundland Power</span></th>
+          <td><span class="prov">Newfoundland and Labrador</span></td>
+          <td><span class="status s-open">Financing, no rebate</span></td>
+          <td>TakeCharge does not offer a rebate on heat pumps, but Newfoundland Power customers can apply to finance the purchase and installation.<br><a href="https://takechargenl.ca/faq/is-there-a-rebate-for-heat-pumps/" target="_blank" rel="noopener">Official TakeCharge FAQ<span class="skip"> (opens in a new tab)</span></a></td>
+        </tr>
+        <tr>
+          <th scope="row"><strong>Canada Greener Homes Grant</strong><span>Government of Canada</span></th>
+          <td><span class="prov">Federal</span></td>
+          <td><span class="status s-closed">Closed</span></td>
+          <td>The grant is closed. December 31, 2025 was the last day to upload documents, and payment requests are no longer accepted.<br><a href="https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/closed-canada-greener-homes-grant-0.html" target="_blank" rel="noopener">Official Canada.ca page<span class="skip"> (opens in a new tab)</span></a></td>
+        </tr>
+        <tr>
+          <th scope="row"><strong>National Heat Pump Rebate</strong><span>Government of Canada</span></th>
+          <td><span class="prov">Federal</span></td>
+          <td><span class="status s-soon">Coming in 2027</span></td>
+          <td>Announced in October 2026 and launching in 2027. The government release says up to $10,000 for eligible low to median income households and $2,000 for other eligible households.<br><a href="https://www.canada.ca/en/environment-climate-change/news/2026/10/federal-funding-will-lower-heating-costs-across-newfoundland-and-labrador.html" target="_blank" rel="noopener">Official news release, Oct 16, 2026<span class="skip"> (opens in a new tab)</span></a></td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="after">Call us with your questions about financing a heat pump: <a href="tel:+15068474328">(506) 847-4328</a>.</p>
+  </div>
+</section>
+
+<section class="where-sec" aria-labelledby="where-h">
+  <div class="wrap">
+    <h2 id="where-h">Saint John, Rothesay and now St. John’s, NL</h2>
+    <p style="margin-top:12px;color:var(--muted)">Two provinces, one local team. Call the number for your side of the border.</p>
+    <div class="places">
+      <div class="place">
+        <span class="prov">New Brunswick</span>
+        <h3>Saint John and our Rothesay showroom</h3>
+        <p>We serve the Saint John area. Call or visit our showroom.</p>
+        <address>103B Hampton Rd., Rothesay NB E2E 3L2</address>
+        <p style="margin:6px 0 0">Mon to Fri, 8 am to 4 pm. Closed Saturday and Sunday.</p>
+        <a class="ph" href="tel:+15068474328">(506) 847-4328</a>
+        <div class="van"><img src="img/van-300.webp" alt="An Ecoheat van with the 847-HEAT number on the side" width="300" height="200" loading="lazy"><span>Look for the van with 847-HEAT on the side.</span></div>
+      </div>
+      <div class="place">
+        <span class="prov">Newfoundland and Labrador</span>
+        <h3>St. John’s, NL</h3>
+        <p>Now in St. John’s, Newfoundland! Call us and ask a few questions.</p>
+        <a class="ph" href="tel:+17095524328">(709) 552-4328</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="how-h">
+  <div class="wrap">
+    <h2 id="how-h">How it works, from your first call to follow up</h2>
+    <ol class="steps">
+      <li><h3>Call or request a quote</h3><p>Phone or send the form to arrange a free quote.</p></li>
+      <li><h3>Get a design for your home</h3><p>Our licensed and authorized Home Energy professionals analyze your needs and offer a design customized for your home.</p></li>
+      <li><h3>Installation and follow up</h3><p>We install, and we also help with repair and maintenance of your heating and cooling systems.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="reviews" class="reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <h2 id="rev-h">What our customers say</h2>
+    <div class="quotes">
+      <blockquote><p>“We had an absolutely great experience with EcoHeat. Our home is much more comfortable now that we have our new heat pump. The installation was quick and easy and all staff were extremely friendly and helpful.”</p><footer>Julia</footer></blockquote>
+      <blockquote><p>“Very impressed with their service. Staff are very professional and polite. Love my heat pump. House is very warm. They are a great local business to work with. Highly recommend them.”</p><footer>Wesley</footer></blockquote>
+      <blockquote><p>“The service was awesome! It was a pleasure to deal with such professional staff! Also have to mention that we love our heat pump! We saved $350 this year in heating costs!”</p><footer>Valued client</footer></blockquote>
+    </div>
+    <div class="rev-meta">
+      <span>A few of the reviews on our site.</span>
+      <a href="https://ecoheat.ca/reviews/" target="_blank" rel="noopener">More reviews here<span class="skip"> (opens in a new tab)</span></a>
+      <a href="https://ecoheat.ca/reviews-2/" target="_blank" rel="noopener">Leave a review<span class="skip"> (opens in a new tab)</span></a>
+      <span>Public listing: 4.1 from 41 reviews on Birdeye, checked Nov 28, 2026</span>
+    </div>
+  </div>
+</section>
+
+<section class="faq" aria-labelledby="faq-h" style="padding-top:0">
+  <div class="wrap faq-grid">
+    <h2 id="faq-h">Questions people ask us</h2>
+    <div>
+      <details><summary>Do you serve Saint John and St. John's?</summary><p>Yes. We serve Saint John and Rothesay from our showroom at 103 Hampton Road in Rothesay, and we are now in St. John's, Newfoundland too. Call (506) 847-4328 in New Brunswick or (709) 552-4328 in Newfoundland.</p></details>
+      <details><summary>What does financing cost?</summary><p>Financing is available at just $39/month, or $75/mo for a dual system, taxes in. If you finance, you may be able to get it for free. Call us to learn more.</p></details>
+      <details><summary>What warranty do you offer on heat pumps?</summary><p>Our heat pump warranty is industry leading: 12 years parts and labour. Daikin heat pumps include yearly maintenance.</p></details>
+      <details><summary>When are you open?</summary><p>Monday to Friday, 8 am to 4 pm. We are closed Saturday and Sunday.</p></details>
+      <details><summary>What else do you do besides heat pumps?</summary><p>Air conditioning, back up power and generators, solar panels, ventilation and air exchangers, insulation, home renovations and improvements, hot water heaters and home automation.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="quote" class="quote" aria-labelledby="q-h">
+  <div class="wrap quote-grid">
+    <div>
+      <h2 id="q-h">Get your free quote</h2>
+      <p>Tell us about your home and how you heat it today. Prefer to talk? Call us Monday to Friday, 8 to 4.</p>
+      <a class="ph" href="tel:+15068474328"><small>New Brunswick</small>(506) 847-4328</a>
+      <a class="ph" href="tel:+17095524328"><small>Newfoundland</small>(709) 552-4328</a>
+      <p style="margin-top:20px"><a class="mail" href="mailto:service@ecoheat.ca">service@ecoheat.ca</a></p>
+    </div>
+    <form id="qform" novalidate>
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email"></label>
+      <label>Home address<input name="address" autocomplete="street-address"></label>
+      <label>Home size (sq ft)<select name="size"><option value="">Choose a range</option><option>Under 1,000</option><option>1,000 to 1,499</option><option>1,500 to 1,999</option><option>2,000 to 2,499</option><option>2,500 to 2,999</option><option>3,000 or more</option><option>Not sure</option></select></label>
+      <label>Current heating<select name="heat"><option value="">Choose one</option><option>Oil</option><option>Electric baseboard</option><option>Propane</option><option>Wood</option><option>Other</option></select></label>
+      <label class="full">Message (optional)<textarea name="msg" rows="4"></textarea></label>
+      <button class="btn btn-primary" type="submit">Get my free quote</button>
+      <p class="demo-note">Demo form: nothing is sent or stored. It gets wired up at launch.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div><h2>Ecoheat</h2><p>103B Hampton Rd.<br>Rothesay NB E2E 3L2<br>Mon to Fri, 8 to 4. Closed Sat and Sun.</p></div>
+      <div><h2>Contact</h2><a href="tel:+15068474328">NB (506) 847-4328</a><a href="tel:+17095524328">NL (709) 552-4328</a><a href="mailto:service@ecoheat.ca">service@ecoheat.ca</a></div>
+      <div><h2>Jump to</h2><a href="#offer">Our offer</a><a href="#rebates">Rebates</a><a href="#quote">Free quote</a></div>
+    </div>
+    <div class="legal">
+      <p><strong>Demo redesign preview. Not affiliated with Ecoheat.</strong></p>
+      <p>The quote form is a demo and gets wired up at launch. Facts, wording and the van and display photos come from ecoheat.ca. Rebate details come from the official program pages linked above, checked Nov 28, 2026.</p>
+    </div>
+  </div>
+</footer>
+<a class="callbar" href="tel:+15068474328">Call (506) 847-4328</a>
+<script>
+document.getElementById('qform').addEventListener('submit',function(e){e.preventDefault();if(this.querySelector('.sent'))return;var p=document.createElement('p');p.className='sent';p.setAttribute('role','status');p.textContent='Thank you, this is a demo. On the real site, this is where the quote request would go. Nothing was sent.';this.appendChild(p);});
+</script>
+</body>
+</html>

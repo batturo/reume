@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HVAC CleanPro | Heat pump, dryer vent and air duct cleaning in New Brunswick (demo redesign v7)</title>
+<meta name="description" content="Heat pump, dryer vent, air exchanger and air duct cleaning. Offices in Saint John, Moncton and Fredericton. Serving NB, NS and PEI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f7f4; --white:#fff; --ink:#13233a; --muted:#4f5d6e; --line:#d6dbe0;
+  --teal:#0b6e5f; --teal-d:#08574b; --mint:#dcefe9; --amber:#f2b33d; --amber-bg:#fdf1d8;
+  --f:"Archivo",system-ui,sans-serif; --w:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--f);font-stretch:100%}
+a{color:inherit}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+h1,h2,h3{margin:0;line-height:1.02;font-stretch:75%;font-weight:800;letter-spacing:-.005em}
+h2{font-size:clamp(34px,4.6vw,54px)}
+h3{font-size:24px;font-stretch:85%;font-weight:700}
+p{margin:0 0 1em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 22px;border-radius:8px;font:700 16px/1 var(--f);text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn-primary{background:var(--teal);color:#fff}.btn-primary:hover{background:var(--teal-d)}
+.btn-line{border-color:var(--ink);color:var(--ink);background:transparent}.btn-line:hover{background:var(--ink);color:#fff}
+
+header.site{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:28px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 21px/1 var(--f);font-stretch:85%}
+.brand .mk{width:30px;height:30px;border-radius:7px;background:var(--ink);color:#fff;display:grid;place-items:center}
+.brand .mk svg{width:18px;height:18px}
+.brand b{color:var(--teal)}
+nav.main{display:flex;gap:22px;margin-left:auto;font-size:15px}
+nav.main a{text-decoration:none;color:var(--muted)}nav.main a:hover{color:var(--ink)}
+.bar .tel{font-weight:700;text-decoration:none}
+.bar .btn{padding:11px 16px;font-size:15px}
+
+/* hero */
+.hero{padding:56px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:end}
+.hero h1{font-size:clamp(50px,8vw,104px);font-stretch:68%}
+.hero h1 span{color:var(--teal)}
+.hero .lede{font-size:20px;max-width:28em;margin:24px 0 28px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.proof{margin-top:22px;font-size:15px;color:var(--muted)}
+.proof strong{color:var(--ink)}
+.signs{background:var(--amber-bg);border:2px solid var(--ink);border-radius:12px;padding:26px}
+.signs h2{font-size:26px;font-stretch:80%;margin-bottom:6px}
+.signs p.sub{font-size:15px;color:var(--muted);margin-bottom:14px}
+.signs ul{list-style:none;padding:0;margin:0}
+.signs li{padding:11px 0;border-top:1px solid rgba(19,35,58,.15);display:grid;grid-template-columns:1fr auto;gap:12px;font-size:16px}
+.signs li span{font-size:13px;font-weight:700;color:var(--muted);white-space:nowrap;align-self:center}
+
+/* ticker of what we clean */
+.cleanlist{margin-top:64px;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);background:var(--white)}
+.cleanlist ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,1fr);max-width:var(--w)}
+.cleanlist li{padding:20px 24px;font:800 22px/1.1 var(--f);font-stretch:75%}
+.cleanlist li+li{border-left:1px solid var(--line)}
+.cleanlist li small{display:block;font:500 14px/1.3 var(--f);font-stretch:100%;color:var(--muted);margin-top:4px}
+
+section{padding:88px 0}
+
+/* services */
+.svc-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:40px}
+.svc-head p{margin:0;color:var(--muted)}
+.svc{border-top:2px solid var(--ink)}
+.svc article{display:grid;grid-template-columns:70px 1fr 1.1fr;gap:28px;padding:30px 0;border-bottom:1px solid var(--line)}
+.svc .n{font:800 40px/1 var(--f);font-stretch:62%;color:var(--teal)}
+.svc h3{margin-bottom:8px}
+.svc article p{margin:0;color:var(--muted)}
+.svc .tell{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-size:15.5px}
+.svc .tell b{display:block;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--teal);margin-bottom:4px}
+.svc .tell.warn{background:var(--amber-bg);border-color:#efd6a1}
+.svc .tell.warn b{color:#8a5a00}
+.svc article.sales{background:var(--mint);border-radius:12px;border:0;padding:30px 24px;margin-top:24px}
+
+/* why */
+.why{background:var(--ink);color:#e3e9f0}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.why h2{color:#fff;margin-bottom:18px}
+.why ol{list-style:none;padding:0;margin:0;counter-reset:w}
+.why li{counter-increment:w;display:grid;grid-template-columns:48px 1fr;padding:18px 0;border-top:1px solid rgba(255,255,255,.18);font-size:19px}
+.why li::before{content:counter(w,decimal-leading-zero);font-weight:800;color:var(--amber);font-stretch:70%}
+
+/* how */
+.how ol{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:2px solid var(--ink);border-radius:12px;overflow:hidden;background:var(--white)}
+.how li{padding:28px}
+.how li+li{border-left:1px solid var(--line)}
+.how li b{display:block;font-size:14px;color:var(--teal);margin-bottom:10px}
+.how h3{margin-bottom:6px}
+.how p{margin:0;color:var(--muted)}
+
+/* area */
+.area{padding-top:0}
+.offices{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.office{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:24px}
+.office h3{font-size:30px;font-stretch:72%}
+.office p{margin:8px 0 0;color:var(--muted)}
+.provs{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;align-items:center}
+.provs span{border:1.5px solid var(--ink);border-radius:999px;padding:6px 14px;font-weight:700;font-size:15px}
+.provs em{font-style:normal;color:var(--muted);font-size:15px;margin-left:6px}
+
+/* faq */
+.faq{padding-top:0}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--teal);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--muted)}
+
+/* quote */
+.quote{background:var(--teal);color:#e4f3ef}
+.quote-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.quote h2{color:#fff;margin-bottom:16px}
+.quote .ph{display:block;font:800 44px/1 var(--f);font-stretch:70%;color:#fff;text-decoration:none;margin:20px 0 6px}
+form{background:var(--white);color:var(--ink);border-radius:14px;padding:28px;display:grid;gap:16px}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700}
+input,select,textarea{font:inherit;font-size:16px;padding:12px;border:1.5px solid #b9c2cc;border-radius:8px;background:#fff;color:var(--ink)}
+fieldset{border:0;padding:0;margin:0}
+legend{font-size:14px;font-weight:700;margin-bottom:8px}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.choices label{flex-direction:row;align-items:center;gap:10px;font-weight:500;font-size:15px;border:1.5px solid #c9d0d7;border-radius:8px;padding:10px 12px;cursor:pointer}
+.choices input{padding:0;width:18px;height:18px;accent-color:var(--teal)}
+.choices label:has(input:checked){border-color:var(--teal);background:var(--mint)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.demo-note{font-size:13px;color:var(--muted);margin:0}
+.sent{background:var(--mint);padding:14px;border-radius:8px;margin:0}
+.sent strong{display:block}
+
+footer.site{padding:56px 0 100px;font-size:15px;color:var(--muted)}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.foot h2{font-size:22px;color:var(--ink);margin-bottom:10px;font-stretch:80%}
+.foot a{display:block;text-decoration:none;color:var(--ink);margin-bottom:4px}
+.legal{padding-top:20px;font-size:13px;max-width:60em}
+.callbar{display:none}
+
+@media (max-width:900px){
+  nav.main,.bar .tel{display:none}.bar .btn{margin-left:auto}
+  .hero-grid,.svc-head,.why-grid,.faq-grid,.quote-grid{grid-template-columns:1fr}
+  .cleanlist ul{grid-template-columns:1fr 1fr}
+  .cleanlist li:nth-child(3){border-left:0}
+  .cleanlist li:nth-child(n+3){border-top:1px solid var(--line)}
+  .svc article{grid-template-columns:44px 1fr;gap:12px 16px}
+  .svc .tell{grid-column:2}
+  .svc .n{font-size:30px}
+  .how ol,.offices{grid-template-columns:1fr}
+  .how li+li{border-left:0;border-top:1px solid var(--line)}
+  .foot{grid-template-columns:1fr}
+  section{padding:64px 0}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--ink);color:#fff;justify-content:center;padding:14px;font-weight:700;text-decoration:none}
+}
+@media (max-width:420px){.wrap{padding:0 16px}.choices{grid-template-columns:1fr}.cleanlist li{padding:16px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="HVAC CleanPro, home"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h7"/></svg></span><span>HVAC <b>CleanPro</b></span></a>
+    <nav class="main" aria-label="Main"><a href="#services">Services</a><a href="#why">Why clean</a><a href="#how">How it works</a><a href="#area">Where we work</a><a href="#quote">Free quote</a></nav>
+    <a class="tel" href="tel:+15067177971">(506) 717-7971</a>
+    <a class="btn btn-primary" href="#quote">Free quote</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h1" style="padding-bottom:0">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 id="h1">Cleaner air starts with a <span>cleaner system.</span></h1>
+      <p class="lede">We clean heat pumps, dryer vents, air exchangers and air ducts for homes across New Brunswick, Nova Scotia and Prince Edward Island.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="tel:+15067177971">Call (506) 717-7971</a>
+        <a class="btn btn-line" href="#quote">Request a free quote</a>
+      </div>
+      <p class="proof"><strong>4.9 on Google</strong> from 60 reviews (Sept 2026) · Offices in Saint John, Moncton and Fredericton · Mon to Fri, 8 AM to 5 PM</p>
+    </div>
+    <aside class="signs" aria-labelledby="signs-h">
+      <h2 id="signs-h">Signs it’s time to call</h2>
+      <p class="sub">Common signs, by system.</p>
+      <ul>
+        <li>Clothes taking longer to dry <span>Dryer vent</span></li>
+        <li>A burning smell when the dryer runs <span>Dryer vent</span></li>
+        <li>Dusty vents and weak airflow <span>Air ducts</span></li>
+        <li>Dirt, debris and cobwebs inside the unit <span>Air exchanger</span></li>
+        <li>Dust, dirt and mould building up over time <span>Heat pump</span></li>
+      </ul>
+    </aside>
+  </div>
+  <div class="cleanlist" aria-label="What we clean">
+    <ul>
+      <li>Heat pumps<small>Mini split deep clean</small></li>
+      <li>Dryer vents<small>Ducts and vents</small></li>
+      <li>Air exchangers<small>Unit cleaning</small></li>
+      <li>Air ducts<small>Furnace and central air</small></li>
+    </ul>
+  </div>
+</section>
+
+<section id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="svc-head">
+      <h2 id="svc-h">Four cleanings, one call to book</h2>
+      <p>Call or send the form and we will get you booked. Each one, and what tells you it’s due.</p>
+    </div>
+    <div class="svc">
+      <article>
+        <span class="n">01</span>
+        <div><h3>Heat pump cleaning</h3><p>A deep clean for your mini split heat pump.</p></div>
+        <div class="tell"><b>What you get</b>Better performance and efficiency, longer equipment life, lower mold risk and cleaner air to breathe.</div>
+      </article>
+      <article>
+        <span class="n">02</span>
+        <div><h3>Dryer duct and vent cleaning</h3><p>Lint build-up in a dryer duct can become a fire hazard.</p></div>
+        <div class="tell warn"><b>Signs it’s time</b>Clothes taking longer to dry and a burning smell are signs of a blocked vent.</div>
+      </article>
+      <article>
+        <span class="n">03</span>
+        <div><h3>Air exchanger cleaning</h3><p>A clean air exchanger runs more efficiently and lasts longer.</p></div>
+        <div class="tell warn"><b>Signs it’s time</b>Dirt, debris and cobwebs inside the unit mean it is time to call.</div>
+      </article>
+      <article>
+        <span class="n">04</span>
+        <div><h3>HVAC air duct cleaning</h3><p>Ducts from your furnace or central air carry air through your home and collect dust and grime.</p></div>
+        <div class="tell warn"><b>Signs it’s time</b>Dusty vents and weak airflow can be signs it is time.</div>
+      </article>
+      <article class="sales">
+        <span class="n">+</span>
+        <div><h3>Heat pump sales</h3><p>We sell central ducted and mini split heat pumps.</p></div>
+        <div class="tell"><b>Ask when you call</b>We can tell you about rebate programs and a Financeit loan option.</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="why" aria-labelledby="why-h">
+  <div class="wrap why-grid">
+    <div>
+      <h2 id="why-h">Why keep your system clean?</h2>
+      <p>Heat pumps naturally collect dust, dirt and mold over time. Regular cleaning helps them work properly and protects the air in your home.</p>
+    </div>
+    <ol>
+      <li>Cleaner air to breathe, with less dust and mold in the system</li>
+      <li>Better performance and efficiency from your equipment</li>
+      <li>A longer life for the system you already paid for</li>
+      <li>Lower fire risk when dryer vents are kept free of lint</li>
+    </ol>
+  </div>
+</section>
+
+<section id="how" class="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <h2 id="how-h">Simple and quick</h2>
+    <ol>
+      <li><b>Step 1</b><h3>Ask for a quote</h3><p>Call or fill out the form. A consultant gets in touch.</p></li>
+      <li><b>Step 2</b><h3>Book your cleaning</h3><p>Pick the service you need and a time that suits you.</p></li>
+      <li><b>Step 3</b><h3>Breathe easier</h3><p>Your system is cleaned and ready to run.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="area" class="area" aria-labelledby="area-h">
+  <div class="wrap">
+    <h2 id="area-h">Three offices, three provinces</h2>
+    <div class="offices">
+      <div class="office"><h3>Saint John</h3><p>1724 Rothesay Rd</p></div>
+      <div class="office"><h3>Moncton</h3><p>New Brunswick</p></div>
+      <div class="office"><h3>Fredericton</h3><p>New Brunswick</p></div>
+    </div>
+    <div class="provs"><span>New Brunswick</span><span>Nova Scotia</span><span>Prince Edward Island</span><em>Not sure we cover you? Call and ask.</em></div>
+  </div>
+</section>
+
+<section class="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <h2 id="faq-h">Questions</h2>
+    <div>
+      <details><summary>Where do you work?</summary><p>We have offices in Saint John, Moncton and Fredericton, and serve homes across New Brunswick, Nova Scotia and Prince Edward Island.</p></details>
+      <details><summary>When are you open?</summary><p>Monday to Friday, 8 AM to 5 PM. We are closed Saturday and Sunday.</p></details>
+      <details><summary>What do you clean?</summary><p>Heat pumps, dryer ducts and vents, air exchangers and HVAC air ducts.</p></details>
+      <details><summary>Do you sell heat pumps?</summary><p>Yes. We sell central ducted and mini split heat pumps, and can tell you about rebate programs and a Financeit loan option.</p></details>
+      <details><summary>How do I get a quote?</summary><p>Call (506) 717-7971 or send the form. Quotes are free and a consultant will get in touch.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="quote" class="quote" aria-labelledby="q-h">
+  <div class="wrap quote-grid">
+    <div>
+      <h2 id="q-h">Request a free quote</h2>
+      <p>Tell us which service you need and where you are. A consultant will get in touch.</p>
+      <a class="ph" href="tel:+15067177971">(506) 717-7971</a>
+      <p>Prefer to call? Mon to Fri, 8 AM to 5 PM. Closed weekends.</p>
+    </div>
+    <form id="qform" novalidate>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <fieldset>
+        <legend>What do you need?</legend>
+        <div class="choices">
+          <label><input type="radio" name="need" value="Heat pump cleaning">Heat pump cleaning</label>
+          <label><input type="radio" name="need" value="Dryer duct and vent cleaning">Dryer duct and vent cleaning</label>
+          <label><input type="radio" name="need" value="Air exchanger cleaning">Air exchanger cleaning</label>
+          <label><input type="radio" name="need" value="HVAC air duct cleaning">HVAC air duct cleaning</label>
+          <label><input type="radio" name="need" value="Heat pump sales">Heat pump sales</label>
+        </div>
+      </fieldset>
+      <label>Anything we should know? (optional)<textarea name="msg" rows="3"></textarea></label>
+      <button class="btn btn-primary" type="submit">Send quote request</button>
+      <p class="demo-note">Demo form: nothing is sent or stored.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div><h2>HVAC CleanPro</h2><p>Saint John, Moncton and Fredericton, NB<br>Mon to Fri, 8 AM to 5 PM</p></div>
+      <div><h2>Contact</h2><a href="tel:+15067177971">(506) 717-7971</a></div>
+      <div><h2>Jump to</h2><a href="#services">Services</a><a href="#how">How it works</a><a href="#quote">Free quote</a></div>
+    </div>
+    <div class="legal">
+      <p><strong>Demo redesign preview. Not affiliated with HVAC CleanPro.</strong></p>
+      <p>Facts taken from hvaccleanpro.ca and public listings (Google figures Sept 2026). No HVAC CleanPro photos or logo images are used. The wordmark and icons are original.</p>
+    </div>
+  </div>
+</footer>
+<a class="callbar" href="tel:+15067177971">Call (506) 717-7971</a>
+<script>
+document.getElementById('qform').addEventListener('submit',function(e){e.preventDefault();if(this.querySelector('.sent'))return;var p=document.createElement('p');p.className='sent';p.setAttribute('role','status');p.innerHTML='<strong>Thank you, this is a demo.</strong>On the real site, this is where the quote request would go. Nothing was sent.';this.appendChild(p);});
+</script>
+</body>
+</html>

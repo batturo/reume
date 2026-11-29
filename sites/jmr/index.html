@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JMR Plumbing | Plumbing, water treatment and hydronic heating in southwest New Brunswick (demo redesign v7)</title>
+<meta name="description" content="Licensed, insured plumbing, EcoWater systems, UV treatment, well pumps and hydronic heating from St. Stephen to Saint John. Call or text any hour: 506-549-9733.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbfcfd; --ink:#0f2236; --muted:#55657a; --line:#d8e0e8;
+  --deep:#0d2f4f; --blue:#1f6fd0; --tint:#e8f1fb; --signal:#e2562b;
+  --head:"Barlow Condensed",system-ui,sans-serif; --body:"Barlow",system-ui,sans-serif; --w:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 var(--body)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1;margin:0;text-transform:uppercase;letter-spacing:.005em}
+h2{font-size:clamp(36px,5vw,58px)}
+h3{font-size:25px}
+p{margin:0 0 1em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 22px;border-radius:6px;font:700 17px/1 var(--body);text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn svg{width:18px;height:18px}
+.btn-blue{background:var(--blue);color:#fff}.btn-blue:hover{background:#185bb0}
+.btn-line{border-color:var(--deep);color:var(--deep)}.btn-line:hover{background:var(--deep);color:#fff}
+
+header.site{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:24px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 24px/1 var(--head);text-transform:uppercase;color:var(--deep)}
+.brand img{width:46px;height:46px;object-fit:contain}
+nav.main{display:flex;gap:22px;margin-left:auto;font-size:16px}
+nav.main a{text-decoration:none;color:var(--muted)}nav.main a:hover{color:var(--ink)}
+.bar .btn{padding:11px 16px;font-size:16px}
+.live{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2bb673;box-shadow:0 0 0 3px rgba(43,182,115,.2)}
+
+/* hero */
+.hero{padding:56px 0 72px;background:#fff;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:start}
+.towns-line{font-size:16px;color:var(--muted);margin-bottom:16px}
+.towns-line b{color:var(--ink)}
+.hero h1{font-size:clamp(54px,8.6vw,112px);color:var(--deep);line-height:.92}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.hero .lede{font-size:20px;max-width:30em;margin:24px 0 0}
+.anyhour{margin-top:30px;display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:center;background:var(--deep);color:#fff;border-radius:10px;padding:22px 24px;max-width:560px}
+.anyhour .num{font:800 44px/1 var(--head);letter-spacing:.01em;text-decoration:none;grid-row:span 2}
+.anyhour small{font-size:15px;color:#b8cbe0}
+.anyhour .acts{display:flex;gap:8px}
+.anyhour .acts a{background:#fff;color:var(--deep);padding:9px 14px;border-radius:6px;font-weight:700;font-size:15px;text-decoration:none}
+.anyhour .acts a.txt{background:transparent;color:#fff;border:1.5px solid #fff}
+.owner{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;box-shadow:0 18px 40px -24px rgba(13,47,79,.45)}
+.owner img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+.owner figcaption{padding:14px 6px 4px}
+.owner figcaption strong{font:700 24px/1 var(--head);text-transform:uppercase;display:block}
+.owner figcaption span{color:var(--muted);font-size:16px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:26px;font-size:16px;color:var(--muted)}
+.facts b{color:var(--ink)}
+
+section{padding:88px 0}
+
+/* services, grouped */
+.svc-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:40px}
+.svc-head p{margin:0;color:var(--muted)}
+.groups{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.group{border-top:4px solid var(--deep);padding-top:18px}
+.group>h3{font-size:30px;color:var(--blue);margin-bottom:6px}
+.group dl{margin:0}
+.group dt{font-weight:700;margin-top:18px}
+.group dd{margin:4px 0 0;color:var(--muted);font-size:16.5px}
+.group img{border-radius:6px;aspect-ratio:3/2;object-fit:cover;width:100%;margin-top:22px}
+
+/* water */
+.water{background:var(--tint)}
+.water-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.water ul.checks{list-style:none;padding:0;margin:22px 0}
+.water ul.checks li{padding:10px 0 10px 34px;border-bottom:1px solid #cfe0f2;position:relative}
+.water ul.checks li::before{content:"";position:absolute;left:0;top:15px;width:18px;height:18px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/11px no-repeat}
+.badges{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.badges img{height:74px;width:auto;background:#fff;border-radius:6px;padding:6px}
+.badges span{font-size:15px;color:var(--muted);max-width:16em}
+.pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pics figure{margin:0}
+.pics img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px}
+.pics figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+.pics figure:first-child{grid-row:span 2}
+.pics figure:first-child img{aspect-ratio:auto;height:100%;min-height:420px}
+
+/* how */
+.how ol{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:h}
+.how li{counter-increment:h;padding:0 22px 0 0;position:relative}
+.how li::before{content:counter(h);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--deep);color:#fff;font:700 22px/1 var(--head);margin-bottom:16px;position:relative;z-index:1}
+.how li::after{content:"";position:absolute;top:21px;left:44px;right:0;height:2px;background:var(--line)}
+.how li:last-child::after{display:none}
+.how h3{margin-bottom:8px}
+.how p{color:var(--muted);margin:0;font-size:16.5px}
+
+/* route */
+.route-sec{background:var(--deep);color:#d9e5f1}
+.route-sec h2{color:#fff}
+.route-sec .sub{margin:12px 0 36px}
+.route{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:0;position:relative}
+.route li{position:relative;padding:28px 18px 0 0;font:700 21px/1.1 var(--head);text-transform:uppercase;color:#fff}
+.route li::before{content:"";position:absolute;top:6px;left:0;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--blue)}
+.route li::after{content:"";position:absolute;top:12px;left:12px;right:0;height:2px;background:#3a5a7c}
+.route li.home::before{background:var(--signal);border-color:var(--signal)}
+.route li small{display:block;font:500 13px var(--body);text-transform:none;color:#9fb6cd;margin-top:4px}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--blue);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--muted)}
+
+/* quote */
+.quote{background:var(--tint)}
+.quote-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.quote .em{background:var(--signal);color:#fff;border-radius:10px;padding:22px 24px;margin-top:24px}
+.quote .em b{display:block;font:700 15px var(--body);text-transform:uppercase;letter-spacing:.04em}
+.quote .em a{font:800 40px/1.1 var(--head);text-decoration:none;color:#fff}
+.quote .em span{display:block;font-size:15px}
+form{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px;display:grid;gap:16px}
+label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:700}
+input,select,textarea{font:inherit;font-size:16px;font-weight:400;padding:12px;border:1.5px solid #b8c6d5;border-radius:6px;background:#fff;color:var(--ink)}
+:focus-visible{outline:3px solid #f2b33d;outline-offset:2px}
+.demo-note{font-size:13px;color:var(--muted);margin:0}
+.sent{background:#dff3e8;padding:14px;border-radius:6px;margin:0;font-size:15px}
+
+footer.site{padding:56px 0 100px;font-size:15px;color:var(--muted)}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.foot h2{font-size:24px;color:var(--ink);margin-bottom:10px}
+.foot a{display:block;text-decoration:none;color:var(--ink);margin-bottom:4px}
+.legal{padding-top:20px;font-size:13px;max-width:60em}
+.callbar{display:none}
+
+@media (max-width:900px){
+  nav.main{display:none}.bar .btn{margin-left:auto;white-space:nowrap;padding:11px 13px}.brand{font-size:20px}
+  .hero{background:#fff}
+  .hero-grid,.svc-head,.water-grid,.faq-grid,.quote-grid{grid-template-columns:1fr}
+  .owner{max-width:420px}
+  .groups{grid-template-columns:1fr}
+  .how ol{grid-template-columns:1fr 1fr;gap:28px}
+  .how li::after{display:none}
+  .foot{grid-template-columns:1fr}
+  section{padding:64px 0}
+  .pics figure:first-child img{min-height:280px}
+  .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30}
+  .callbar a{background:var(--blue);color:#fff;text-align:center;padding:14px;font-weight:700;text-decoration:none}
+  .callbar a+a{background:var(--deep)}
+}
+@media (max-width:480px){.wrap{padding:0 16px}.how ol{grid-template-columns:1fr}.anyhour{grid-template-columns:1fr}.anyhour .num{font-size:38px;grid-row:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="img/logo-200.webp" alt="" width="200" height="200">JMR Plumbing</a>
+    <nav class="main" aria-label="Main"><a href="#services">Services</a><a href="#water">Water treatment</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#quote">Free quote</a></nav>
+    <a class="btn btn-blue" href="tel:+15065499733"><span class="live" aria-hidden="true"></span>506-549-9733</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="towns-line">Based in <b>St. Stephen</b>. Serving <b>Saint John</b>, <b>Hampton</b> and southwest New Brunswick.</p>
+      <h1 id="h1">Plumbing and clean water, <em>any hour.</em></h1>
+      <p class="lede">Licensed, insured plumbing, EcoWater systems, UV treatment, well pumps and hydronic heating for homes and businesses.</p>
+      <div class="anyhour">
+        <a class="num" href="tel:+15065499733">506-549-9733</a>
+        <small>24/7 service. Call or text.</small>
+        <div class="acts"><a href="tel:+15065499733">Call</a><a class="txt" href="sms:+15065499733">Text</a></div>
+      </div>
+      <div class="facts"><span><b>5.0 on Google</b>, 43 reviews (Sept 2026)</span><span><b>VIQUA-certified</b> installer</span><span><b>EcoWater</b> authorized dealer</span></div>
+    </div>
+    <figure class="owner">
+      <img src="img/owner-800.webp" alt="Jordan Rebeck, owner of JMR Plumbing" width="800" height="1000">
+      <figcaption><strong>Jordan Rebeck, owner</strong><span>Licensed and insured. 25 years in plumbing across residential, institutional and service work.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="svc-head">
+      <h2 id="svc-h">Plumbing, water and heat, handled by one local pro</h2>
+      <p>Full-service plumbing and water treatment for residential and commercial properties. Owned and run by Jordan, a licensed and insured plumber.</p>
+    </div>
+    <div class="groups">
+      <div class="group">
+        <h3>Plumbing</h3>
+        <dl>
+          <dt>Drain cleaning</dt><dd>Kitchen sinks, bathroom drains and main lines cleared to restore proper flow.</dd>
+          <dt>Plumbing service and repairs</dt><dd>Leaks, fixture problems and system faults diagnosed and fixed, from routine to urgent.</dd>
+          <dt>New construction plumbing</dt><dd>Complete plumbing for builders and homeowners, from rough-in to final fixtures.</dd>
+          <dt>Faucets and fixtures</dt><dd>Custom faucet and fixture installation for kitchens, bathrooms and custom homes.</dd>
+        </dl>
+        <img src="img/manifold-800.webp" alt="Plumbing manifold with coloured lines" width="800" height="1000" loading="lazy">
+      </div>
+      <div class="group">
+        <h3>Water</h3>
+        <dl>
+          <dt>Water softeners and EcoWater</dt><dd>Softeners, whole-home filtration and drinking water systems from an authorized EcoWater dealer.</dd>
+          <dt>UV water sterilization</dt><dd>VIQUA-certified UV systems that suit homes on well water.</dd>
+          <dt>Well pump services</dt><dd>Installation, repair and maintenance, including pressure problems.</dd>
+        </dl>
+      </div>
+      <div class="group">
+        <h3>Heat</h3>
+        <dl>
+          <dt>Hydronic heating</dt><dd>Installation and troubleshooting of water-based heating systems.</dd>
+          <dt>PTAC installation and maintenance</dt><dd>Residential and commercial PTAC units, installed and serviced.</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="water" class="water" aria-labelledby="w-h">
+  <div class="wrap water-grid">
+    <div>
+      <h2 id="w-h">Better water, installed and serviced locally</h2>
+      <p style="margin-top:16px">From softeners to reverse osmosis and UV, we set up the right system for your water and look after it afterwards.</p>
+      <ul class="checks">
+        <li>Water softeners and whole-home filtration</li>
+        <li>Drinking water and reverse osmosis systems</li>
+        <li>UV sterilization for well water</li>
+        <li>Service from the same local team, residential and commercial</li>
+      </ul>
+      <div class="badges">
+        <img src="img/ecowater-260.webp" alt="EcoWater logo, our authorized dealer badge" width="260" height="173" loading="lazy">
+        <img src="img/viqua-260.webp" alt="VIQUA Certified Installer badge, our installer badge" width="260" height="260" loading="lazy">
+        <span>EcoWater authorized dealer and VIQUA-certified installer.</span>
+      </div>
+    </div>
+    <div class="pics">
+      <figure><img src="img/uv-800.webp" alt="UV water treatment unit" width="800" height="1000" loading="lazy"><figcaption>A VIQUA UV system with its filter housing.</figcaption></figure>
+      <figure><img src="img/softener-800.webp" alt="Water softener equipment" width="800" height="1000" loading="lazy"><figcaption>Water softener equipment.</figcaption></figure>
+      <figure><img src="img/tank-800.webp" alt="Well pressure tank" width="800" height="1000" loading="lazy"><figcaption>Well pressure tank.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <h2 id="how-h">From first message to job done</h2>
+    <ol>
+      <li><h3>Call, text or request a quote</h3><p>Tell us what is going on, or what you want installed.</p></li>
+      <li><h3>We diagnose and explain</h3><p>The problem is diagnosed and the work is explained before it starts.</p></li>
+      <li><h3>We repair or install</h3><p>The job is carried out by a licensed, insured plumber.</p></li>
+      <li><h3>Service stays available</h3><p>Water treatment and well systems are serviced after install.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="route-sec" aria-labelledby="r-h">
+  <div class="wrap">
+    <h2 id="r-h">From St. Stephen to Saint John</h2>
+    <p class="sub">Not on the list? Call or text and ask.</p>
+    <ul class="route">
+      <li class="home">St. Stephen<small>Home base</small></li>
+      <li>St. Andrews</li><li>St. George</li><li>Blacks Harbour</li><li>Grand Manan</li><li>Saint John</li><li>Rothesay</li><li>Quispamsis</li><li>Hampton</li><li>Grand Bay-Westfield</li><li>St. Martins</li><li>Sussex</li><li>Fredericton<small>EcoWater</small></li>
+    </ul>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <h2 id="faq-h">Questions</h2>
+    <div>
+      <details><summary>Do you offer emergency plumbing?</summary><p>We offer 24/7 service. Call or text 506-549-9733.</p></details>
+      <details><summary>Can you install water treatment systems?</summary><p>Yes. We are an authorized EcoWater dealer and a VIQUA-certified installer for UV water sterilization.</p></details>
+      <details><summary>Can you help with hydronic heating?</summary><p>We install and troubleshoot hydronic (water-based) heating systems, and we work on PTAC units.</p></details>
+      <details><summary>Where do you work?</summary><p>From St. Stephen through St. Andrews, St. George, Blacks Harbour, Grand Manan, Saint John, Rothesay, Quispamsis, Hampton, Grand Bay-Westfield, St. Martins and Sussex.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="quote" class="quote" aria-labelledby="q-h">
+  <div class="wrap quote-grid">
+    <div>
+      <h2 id="q-h">Need a plumber?</h2>
+      <p style="margin-top:14px">For emergencies, call or text. For everything else, send a quote request.</p>
+      <div class="em"><b>Emergency? 24/7</b><a href="tel:+15065499733">506-549-9733</a><span>Call or text, any hour.</span></div>
+    </div>
+    <form id="qform" novalidate>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>What do you need?<select name="need"><option>Plumbing repair or service</option><option>Drain cleaning</option><option>New construction plumbing</option><option>Water softener or EcoWater system</option><option>Reverse osmosis or UV system</option><option>Well pump</option><option>Hydronic heating or PTAC</option><option>Something else</option></select></label>
+      <label>Anything we should know? (optional)<textarea name="msg" rows="4"></textarea></label>
+      <button class="btn btn-blue" type="submit">Send quote request</button>
+      <p class="demo-note">Demo form: nothing is sent or stored.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div><h2>JMR Plumbing</h2><p>Based in St. Stephen, NB<br>Serving southwest New Brunswick</p></div>
+      <div><h2>Contact</h2><a href="tel:+15065499733">506-549-9733 (call or text)</a><a href="mailto:jmrplumbing9@gmail.com">jmrplumbing9@gmail.com</a></div>
+      <div><h2>Jump to</h2><a href="#services">Services</a><a href="#how">How it works</a><a href="#quote">Free quote</a></div>
+    </div>
+    <div class="legal">
+      <p><strong>Demo redesign preview. Not affiliated with JMR Plumbing.</strong></p>
+      <p>Facts and photos come from jmrplumbing.ca (home, about, services and EcoWater pages) and public listings (Google figures, Sept 2026). Photos and badges are the company's own, shown here for this preview only.</p>
+    </div>
+  </div>
+</footer>
+<div class="callbar"><a href="tel:+15065499733">Call</a><a href="sms:+15065499733">Text</a></div>
+<script>
+document.getElementById('qform').addEventListener('submit',function(e){e.preventDefault();if(this.querySelector('.sent'))return;var p=document.createElement('p');p.className='sent';p.setAttribute('role','status');p.textContent='Thank you, this is a demo. On the real site, this is where the quote request would go. Nothing was sent.';this.appendChild(p);});
+</script>
+</body>
+</html>

@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AJW Mechanical | Heating, cooling, heat pumps and refrigeration in southern New Brunswick (demo redesign v7)</title>
+<meta name="description" content="Heat pumps, air conditioning, ventilation, commercial HVAC and refrigeration for homes and businesses across southern New Brunswick, since 1996.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#274479; --navy-d:#1a2f55; --cyan:#02b7d0; --cyan-d:#0396aa; --steel:#eef1f5; --white:#fff;
+  --ink:#16223a; --muted:#56627a; --line:#d5dbe4; --flame:#e0482f;
+  --head:"Saira Condensed",system-ui,sans-serif; --body:"Source Sans 3",system-ui,sans-serif; --w:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--white);color:var(--ink);font:400 18px/1.6 var(--body)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1;margin:0;letter-spacing:.005em}
+h2{font-size:clamp(36px,4.8vw,56px)}
+h3{font-size:25px}
+p{margin:0 0 1em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 22px;border-radius:2px;font:700 17px/1 var(--body);text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn-cyan{background:var(--cyan);color:var(--navy-d)}.btn-cyan:hover{background:#29c8de}
+.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:var(--navy-d)}
+.btn-line{border-color:#fff;color:#fff}.btn-line:hover{background:#fff;color:var(--navy)}
+
+.topline{background:var(--navy-d);color:#c9d5ea;font-size:15px}
+.topline .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:7px;padding-bottom:7px;flex-wrap:wrap}
+.topline a{color:#fff;text-decoration:none;font-weight:600}
+header.site{position:sticky;top:0;z-index:20;background:#fff;border-bottom:3px solid var(--navy)}
+.bar{display:flex;align-items:center;gap:28px;height:72px}
+.brand svg{width:150px;height:auto;display:block}
+nav.main{display:flex;gap:24px;margin-left:auto;font-size:16px;font-weight:600}
+nav.main a{text-decoration:none;color:var(--muted)}nav.main a:hover{color:var(--navy)}
+.bar .btn{padding:12px 16px;font-size:16px}
+
+/* hero */
+.hero{position:relative;background:var(--navy-d);color:#fff}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
+.hero-copy{padding:64px 48px 56px 0;display:flex;flex-direction:column;justify-content:center}
+.since{font:800 15px/1 var(--head);letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin-bottom:18px}
+.hero h1{font-size:clamp(46px,5.8vw,78px);text-transform:uppercase;line-height:.95}
+.hero .lede{font-size:20px;color:#d3ddef;margin:22px 0 30px;max-width:30em}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-photo{position:relative;margin-right:calc((100vw - min(100vw, var(--w)))/-2 - 24px)}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.hero-photo figcaption{position:absolute;left:0;bottom:0;background:var(--cyan);color:var(--navy-d);font-weight:700;padding:12px 18px;font-size:16px}
+.ribbon{background:var(--steel);border-bottom:1px solid var(--line)}
+.ribbon ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,1fr);max-width:var(--w)}
+.ribbon li{padding:18px 24px;font-size:16px;color:var(--muted)}
+.ribbon li b{display:block;font:700 24px/1.1 var(--head);color:var(--navy)}
+.ribbon li+li{border-left:1px solid var(--line)}
+
+section{padding:88px 0}
+
+/* split */
+.split-head{max-width:46em;margin-bottom:40px}
+.split-head p{color:var(--muted);margin-top:12px}
+.tracks{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.track{border:1px solid var(--line);border-top:6px solid var(--cyan)}
+.track.com{border-top-color:var(--navy)}
+.track-top{position:relative}
+.track-top img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.track-top h3{position:absolute;left:0;bottom:0;background:#fff;padding:12px 22px 0 24px;font-size:34px;text-transform:uppercase;color:var(--navy)}
+.track ul{list-style:none;margin:0;padding:8px 24px 24px}
+.track li{padding:16px 0;border-bottom:1px solid var(--line)}
+.track li:last-child{border-bottom:0}
+.track li strong{display:block;font-size:19px}
+.track li span{color:var(--muted);font-size:16.5px}
+
+/* heat pump band */
+.hp{background:var(--navy);color:#dbe4f3}
+.hp-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hp h2{color:#fff;margin-bottom:16px}
+.hp .brands{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}
+.hp .brands span{background:#fff;color:var(--navy);font:700 20px/1 var(--head);padding:10px 16px;text-transform:uppercase}
+.hp .brands span.all{background:var(--cyan);color:var(--navy-d)}
+.hp ul{padding-left:20px;margin:0}
+.hp li{margin-bottom:6px}
+.hp img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.combrands{margin-top:56px;border-top:1px solid rgba(255,255,255,.2);padding-top:24px;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline}
+.combrands b{color:#fff;font-weight:600;margin-right:8px}
+.combrands span{font:700 22px/1 var(--head);text-transform:uppercase;color:#fff;opacity:.85}
+
+/* team */
+.team-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.team-grid>div>p{color:var(--muted);margin-top:14px}
+.crew{display:flex;gap:28px;margin-top:22px}
+.crew div{border-left:4px solid var(--cyan);padding-left:14px}
+.crew b{display:block;font:800 44px/1 var(--head);color:var(--navy)}
+.crew span{font-size:16px;color:var(--muted)}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.person img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.person h3{margin:14px 0 4px;font-size:28px;color:var(--navy)}
+.person .role{font-weight:700;color:var(--cyan-d);margin:0 0 6px}
+.person p{color:var(--muted);font-size:16.5px;margin:0}
+
+/* how */
+.how{background:var(--steel)}
+.how ol{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;counter-reset:h}
+.how li{counter-increment:h;background:#fff;border:1px solid var(--line);padding:24px}
+.how li::before{content:counter(h);font:800 48px/1 var(--head);color:var(--cyan);display:block;margin-bottom:10px}
+.how h3{margin-bottom:8px;color:var(--navy)}
+.how p{color:var(--muted);margin:0;font-size:16.5px}
+
+/* area + faq */
+.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.office{border:2px solid var(--navy);padding:28px}
+.office h3{color:var(--navy);font-size:28px;margin-bottom:10px}
+.office address{font-style:normal;font-size:20px;margin-bottom:12px}
+.office a{display:block;font-weight:700;text-decoration:none;color:var(--navy);font-size:20px}
+.office small{color:var(--muted);font-weight:400;font-size:15px}
+details{border-top:1px solid var(--line);padding:16px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--cyan-d);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--muted)}
+
+/* quote */
+.quote{background:var(--navy-d);color:#d3ddef}
+.quote-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.quote h2{color:#fff;margin-bottom:14px}
+.quote .ph{display:block;font:800 46px/1 var(--head);color:#fff;text-decoration:none;margin:20px 0 6px}
+.quote .tf{color:#fff;font-weight:600}
+form{background:#fff;color:var(--ink);padding:28px;display:grid;gap:16px;border-top:6px solid var(--cyan)}
+label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:700}
+input,select,textarea{font:inherit;font-size:16px;font-weight:400;padding:12px;border:1.5px solid #b9c3d2;border-radius:2px;background:#fff;color:var(--ink)}
+:focus-visible{outline:3px solid #f2b33d;outline-offset:2px}
+.demo-note{font-size:13px;color:var(--muted);margin:0}
+.sent{background:#dff5f8;padding:14px;margin:0;font-size:15px}
+
+footer.site{padding:56px 0 100px;font-size:15px;color:var(--muted)}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.foot h2{font-size:24px;color:var(--ink);margin-bottom:10px}
+.foot a{display:block;text-decoration:none;color:var(--ink);margin-bottom:4px}
+.legal{padding-top:20px;font-size:13px;max-width:60em}
+.callbar{display:none}
+
+@media (max-width:960px){
+  nav.main{display:none}.bar .btn{margin-left:auto}
+  .hero-grid{grid-template-columns:1fr;min-height:0}
+  .hero-photo{margin:0 -24px;height:300px;order:-1}
+  .hero-copy{padding:40px 0 48px}
+  .ribbon ul{grid-template-columns:1fr 1fr}
+  .ribbon li:nth-child(3){border-left:0}
+  .ribbon li:nth-child(n+3){border-top:1px solid var(--line)}
+  .tracks,.hp-grid,.team-grid,.area-grid,.quote-grid{grid-template-columns:1fr}
+  .how ol{grid-template-columns:1fr 1fr}
+  .foot{grid-template-columns:1fr}
+  section{padding:64px 0}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--cyan);color:var(--navy-d);justify-content:center;padding:14px;font-weight:700;text-decoration:none}
+}
+@media (max-width:520px){.wrap{padding:0 16px}.hero-photo{margin:0 -16px}.how ol,.people{grid-template-columns:1fr}.track-top h3{font-size:26px}.topline .wrap span{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div class="topline"><div class="wrap"><span>89 Red Head Rd, Saint John, NB</span><span>Local <a href="tel:+15066480111">506-648-0111</a> · Toll-free <a href="tel:+18776480111">877-648-0111</a></span></div></div>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="AJW Mechanical, home"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 739.13 221.14"><defs><style>.aj1{fill:#274479;}.aj1,.aj2{fill-rule:evenodd;}.aj2{fill:#02b7d0;}</style></defs><g id="Layer_2" data-name="Layer 2"><g id="Layer_1-2" data-name="Layer 1"><polygon class="aj1" points="570.78 157.28 611.4 157.28 636.13 64.42 660.86 157.28 700.9 157.28 739.06 0.03 697.78 0.03 679.46 83.06 658.7 0.03 614.95 0.03 593.01 82.11 575.06 0.03 533.23 0.03 570.78 157.28"/><path class="aj1" d="M405,157.28,342,0H303.28L241.91,157.28h43.46l12.18-33.17h50.5l12.75,33.17Zm-70.58-69H310.65L322.38,56Z"/><path class="aj1" d="M473.79,0V99.9q0,15.91-3.05,20.13-2.4,3.3-9.32,3.3-6.68,0-9.82-5.17a40.39,40.39,0,0,1-4.91-17l-37,.43v5q0,25.46,13.38,39.33t37.22,13.9q20.1,0,33-8.86A45.09,45.09,0,0,0,511,127.75q3.48-10.32,3.48-29.72V0Z"/><path class="aj1" d="M241.86,220.05h16.23V179.64l7.62,40.41h10.7l7.65-40.41v40.41h16.2V165.87h-25l-4.16,21.28L267,165.87H241.86Zm237.83-18.63,4.05-21.62,3.94,21.62Zm-20.25,18.63H476.2l1.7-9.36h11.48l1.56,9.36H507.7l-14.05-54.18h-20Zm56.95,0h16.3V192.18L543,220.05h18.12V165.87H545v27.79l-10.25-27.79H516.39Zm55.79,0h16.31V165.87H572.18ZM624,197.51v9.36c0,4.07-2,5-4.63,5-2.35,0-4.5-.83-4.5-5V178.21c0-3.24,2-4.33,4.39-4.33,2.59,0,4.74,1.18,4.74,4.33v6.68h16.43v-6.43c0-8.26-6.76-13.85-21.17-13.85-6.73,0-11.34,1.34-14.5,3.1-3.94,2.24-6.2,5.17-6.2,10.08v30.33c0,7.6,6.43,13,20.59,13,14.63,0,21-5.59,21.16-13l.12-10.61Zm43,3.91,4-21.62L675,201.42Zm-20.25,18.63h16.78l1.68-9.36h11.48l1.67,9.36h16.76l-14-54.18H660.94Zm57,0h35.33V209.94h-19V165.87H703.8Z"/><polygon class="aj1" points="311.18 220.05 348.07 220.05 348.07 209.94 327.49 209.94 327.49 196.92 344.24 196.92 344.24 187.15 327.49 187.15 327.49 175.14 346.06 175.14 346.06 165.87 311.18 165.87 311.18 220.05"/><path class="aj1" d="M382.28,197.51v9.36c0,4.07-2,5-4.61,5-2.37,0-4.52-.83-4.52-5V178.21c0-3.24,2-4.33,4.41-4.33,2.57,0,4.72,1.18,4.72,4.33v6.68H398.7v-6.43c0-8.26-6.76-13.85-21.14-13.85-6.76,0-11.37,1.34-14.52,3.1-3.94,2.24-6.2,5.17-6.2,10.08v30.33c0,7.6,6.42,13,20.61,13,14.6,0,21-5.59,21.14-13l.11-10.61Z"/><polygon class="aj1" points="408.81 220.05 425.15 220.05 425.15 197.76 434.48 197.76 434.48 220.05 450.78 220.05 450.78 165.87 434.48 165.87 434.48 187.15 425.15 187.15 425.15 165.87 408.81 165.87 408.81 220.05"/></g><g id="Layer_4" data-name="Layer 4"><path class="aj2" d="M167.93,67.09c57.48,59.83-48.47,98.5-23.91,145.39-61.79-55.12,29.26-94.58,23.91-145.39"/><path class="aj1" d="M195.67,115.5c-2.93,27-26.75,49.93-36.83,69.86-14,27.62,8,41,32.14,30.37,16.28-7.17,29-25.18,26.41-47.53-2.34,8-7.06,19-13,25-9.56,9.79-17.42,2.84-8.8-11.84,8.38-14.27,24.84-30.52,0-65.9"/></g><g id="Layer_3" data-name="Layer 3"><path class="aj2" d="M74.92,173.82h3.14a2.61,2.61,0,0,0,2.61-2.61V137.49l14.19,15.23a2.62,2.62,0,0,0,3.69.13l2.3-2.14A2.62,2.62,0,0,0,101,147l-20.31-21.8V104.33a2.61,2.61,0,0,0-2.61-2.61H74.92a2.61,2.61,0,0,0-2.61,2.61v20.89L52,147a2.62,2.62,0,0,0,.13,3.69l2.3,2.14a2.62,2.62,0,0,0,3.69-.13l14.19-15.23v33.72a2.61,2.61,0,0,0,2.61,2.61"/><path class="aj1" d="M151.07,131.57l1.57-2.73a2.63,2.63,0,0,0-1-3.57l-29.24-16.79,20.27-4.72a2.62,2.62,0,0,0,2-3.13l-.72-3.07a2.61,2.61,0,0,0-3.13-2l-29,6.75L93.68,92a2.62,2.62,0,0,0-3.57,1l-1.57,2.73a2.61,2.61,0,0,0,1,3.56l18.11,10.41,8.79,28.47a2.61,2.61,0,0,0,3.26,1.72l3-.93a2.61,2.61,0,0,0,1.72-3.26l-6.13-19.88,29.23,16.79a2.62,2.62,0,0,0,3.57-1"/><path class="aj2" d="M.35,45l1.56-2.73a2.63,2.63,0,0,1,3.57-1l29.23,16.8L28.58,38.2a2.61,2.61,0,0,1,1.72-3.26l3-.93a2.61,2.61,0,0,1,3.26,1.72L45.36,64.2,63.47,74.61a2.62,2.62,0,0,1,1,3.56L62.87,80.9a2.62,2.62,0,0,1-3.57,1L41.19,71.46l-29,6.75A2.61,2.61,0,0,1,9,76.26l-.71-3.07a2.61,2.61,0,0,1,1.95-3.13l20.27-4.72L1.31,48.55A2.62,2.62,0,0,1,.35,45"/><path class="aj1" d="M1.91,131.57.35,128.84a2.62,2.62,0,0,1,1-3.57l29.24-16.79-20.27-4.72a2.61,2.61,0,0,1-1.95-3.13L9,97.56a2.61,2.61,0,0,1,3.13-2l29,6.75L59.31,92a2.62,2.62,0,0,1,3.56,1l1.57,2.73a2.61,2.61,0,0,1-1,3.56L45.36,109.62l-8.79,28.47a2.61,2.61,0,0,1-3.26,1.72l-3-.93a2.61,2.61,0,0,1-1.72-3.26l6.13-19.88L5.48,132.53a2.62,2.62,0,0,1-3.57-1"/><path class="aj2" d="M152.64,45l-1.57-2.73a2.63,2.63,0,0,0-3.57-1l-29.23,16.8L124.4,38.2a2.61,2.61,0,0,0-1.72-3.26l-3-.93a2.61,2.61,0,0,0-3.26,1.72L107.62,64.2,89.51,74.61a2.62,2.62,0,0,0-1,3.56l1.57,2.73a2.62,2.62,0,0,0,3.57,1l18.11-10.4,29,6.75a2.61,2.61,0,0,0,3.13-1.95l.72-3.07a2.62,2.62,0,0,0-2-3.13l-20.26-4.72,29.23-16.79a2.63,2.63,0,0,0,1-3.57"/><path class="aj1" d="M74.92,0h3.14a2.61,2.61,0,0,1,2.61,2.61V36.33L94.86,21.1A2.62,2.62,0,0,1,98.55,21l2.3,2.15a2.62,2.62,0,0,1,.13,3.69L80.67,48.61V69.5a2.62,2.62,0,0,1-2.61,2.61H74.92a2.62,2.62,0,0,1-2.61-2.61V48.61L52,26.81a2.62,2.62,0,0,1,.13-3.69L54.43,21a2.62,2.62,0,0,1,3.69.13L72.31,36.33V2.61A2.61,2.61,0,0,1,74.92,0"/></g></g></svg></a>
+    <nav class="main" aria-label="Main"><a href="#services">Services</a><a href="#heatpumps">Heat pump service</a><a href="#team">Team</a><a href="#how">How it works</a><a href="#quote">Free quote</a></nav>
+    <a class="btn btn-navy" href="tel:+15066480111">(506) 648-0111</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h1" style="padding:0">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="since">Serving New Brunswick since 1996</p>
+      <h1 id="h1">Heating, cooling and refrigeration.</h1>
+      <p class="lede">Heat pumps, air conditioning, ventilation, commercial HVAC and refrigeration for homes and businesses across southern New Brunswick.</p>
+      <div class="actions">
+        <a class="btn btn-cyan" href="tel:+15066480111">Call (506) 648-0111</a>
+        <a class="btn btn-line" href="#quote">Request a quote</a>
+      </div>
+    </div>
+    <figure class="hero-photo" style="margin-top:0;margin-bottom:0">
+      <img src="img/tech-1200.webp" alt="One of our technicians servicing a heat pump outdoor unit" width="1200" height="800">
+      <figcaption>Heat pump service on all makes and models</figcaption>
+    </figure>
+  </div>
+</section>
+<div class="ribbon">
+  <ul>
+    <li><b>Since 1996</b>Serving southern NB</li>
+    <li><b>10 + 2</b>Service technicians and control technicians</li>
+    <li><b>All makes</b>Serviced, whoever installed them</li>
+    <li><b>4.4 on Google</b>40 reviews (Sept 2026)</li>
+  </ul>
+</div>
+
+<section id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="split-head">
+      <h2 id="svc-h">Comfort and cold, for homes and businesses</h2>
+      <p>Sales and service for heating, cooling, ventilation and refrigeration.</p>
+    </div>
+    <div class="tracks">
+      <article class="track">
+        <div class="track-top"><img src="img/coils-600.webp" alt="Heat pump coils" width="600" height="450" loading="lazy"><h3>For your home</h3></div>
+        <ul>
+          <li><strong>Ducted and mini split heat pumps</strong><span>Sold and installed in Fujitsu, Mitsubishi and Daikin ranges, for homes and businesses of all sizes.</span></li>
+          <li><strong>Heat pump service and deep clean</strong><span>Service on all makes and models, whether we installed them or not, plus a heat pump deep clean.</span></li>
+          <li><strong>Air conditioning</strong><span>Residential air conditioners, sold and serviced.</span></li>
+          <li><strong>Geothermal and pool heat pumps</strong><span>Sales and service for geothermal and pool heat pumps.</span></li>
+          <li><strong>Ventilation and air quality</strong><span>Heat recovery ventilators and indoor air quality equipment.</span></li>
+        </ul>
+      </article>
+      <article class="track com">
+        <div class="track-top"><img src="img/commercial-1400.webp" alt="Commercial HVAC ductwork on a roof" width="1400" height="700" loading="lazy"><h3>For your business</h3></div>
+        <ul>
+          <li><strong>Commercial HVAC</strong><span>Rooftop units, chillers, split units and VRF systems from brands such as Carrier, Lennox, Trane, Mitsubishi, Daikin and LG.</span></li>
+          <li><strong>Commercial heat pumps</strong><span>Service and installs on commercial heat pump equipment, including York units.</span></li>
+          <li><strong>Commercial refrigeration</strong><span>Service on all makes and models of refrigeration units.</span></li>
+          <li><strong>Building controls</strong><span>Prolon building controls for commercial systems.</span></li>
+          <li><strong>Warranty</strong><span>We warrant all commercial service, installs and maintenance.</span></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="heatpumps" class="hp" aria-labelledby="hp-h">
+  <div class="wrap">
+    <div class="hp-grid">
+      <div>
+        <h2 id="hp-h">Service for every make, not only the ones we install</h2>
+        <p>We sell and install Fujitsu, Mitsubishi and Daikin heat pumps, and we service all makes and models.</p>
+        <div class="brands"><span>Fujitsu</span><span>Mitsubishi</span><span>Daikin</span><span class="all">All makes serviced</span></div>
+        <ul>
+          <li>Ducted and mini split heat pumps</li>
+          <li>Heat pump deep clean</li>
+          <li>Geothermal and pool heat pumps</li>
+          <li>Service whether or not we installed the unit</li>
+        </ul>
+      </div>
+      <img src="img/inside-600.webp" alt="Inside a York commercial heat pump" width="600" height="450" loading="lazy">
+    </div>
+    <div class="combrands"><b>Commercial brands we work with</b><span>Carrier</span><span>Lennox</span><span>Trane</span><span>York</span><span>Mitsubishi</span><span>Daikin</span><span>LG</span></div>
+  </div>
+</section>
+
+<section id="team" aria-labelledby="team-h">
+  <div class="wrap team-grid">
+    <div>
+      <h2 id="team-h">Owner and sales, on the phone and in the field</h2>
+      <p>About us: a friendly, no-pressure start with the people who run the company.</p>
+      <div class="crew"><div><b>10</b><span>trained service technicians</span></div><div><b>2</b><span>control technicians</span></div></div>
+    </div>
+    <div class="people">
+      <div class="person"><img src="img/mercer-600.webp" alt="Charles Mercer, owner" width="600" height="450" loading="lazy"><h3>Charles Mercer</h3><p class="role">Owner since 2004</p><p>Often in the field, managing the team or working on installs and maintenance.</p></div>
+      <div class="person"><img src="img/miller-600.webp" alt="Peter Miller, sales manager" width="600" height="450" loading="lazy"><h3>Peter Miller</h3><p class="role">Sales manager</p><p>The product expert, with 25 years of experience.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <h2 id="how-h">From first call to year-round comfort</h2>
+    <ol>
+      <li><h3>Call or send a request</h3><p>Tell us about your home or business and what you need.</p></li>
+      <li><h3>Talk it through</h3><p>A no-pressure conversation with the sales team about the right equipment.</p></li>
+      <li><h3>Installed by trained techs</h3><p>Trained technicians install the equipment.</p></li>
+      <li><h3>Looked after for years</h3><p>Service and maintenance for heat pumps, HVAC and refrigeration.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section aria-labelledby="area-h">
+  <div class="wrap area-grid">
+    <div>
+      <h2 id="area-h">Southern New Brunswick</h2>
+      <p style="margin:14px 0 24px;color:var(--muted)">We are the go-to provider in southern New Brunswick, for residential and commercial customers. Our office is in Saint John.</p>
+      <div class="office">
+        <h3>Saint John office</h3>
+        <address>89 Red Head Rd<br>Saint John, NB E2P 1K8</address>
+        <a href="tel:+15066480111">506-648-0111 <small>local</small></a>
+        <a href="tel:+18776480111">877-648-0111 <small>toll-free</small></a>
+      </div>
+    </div>
+    <div>
+      <h2 style="font-size:36px;margin-bottom:14px">Questions</h2>
+      <details><summary>Do you service heat pumps you did not install?</summary><p>Yes. We service all makes and models.</p></details>
+      <details><summary>Which heat pump brands do you sell?</summary><p>Fujitsu, Mitsubishi and Daikin, in ducted and mini split ranges.</p></details>
+      <details><summary>Do you work on commercial refrigeration?</summary><p>Yes, on all makes and models of refrigeration units, plus commercial HVAC and building controls.</p></details>
+      <details><summary>Is there a warranty?</summary><p>We warrant all commercial service, installs and maintenance.</p></details>
+      <details><summary>How big is the team?</summary><p>10 trained service technicians and 2 control technicians.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="quote" class="quote" aria-labelledby="q-h">
+  <div class="wrap quote-grid">
+    <div>
+      <h2 id="q-h">Ready for year-round comfort?</h2>
+      <p>Call the local office, or send a quote request.</p>
+      <a class="ph" href="tel:+15066480111">(506) 648-0111</a>
+      <p>Toll-free <a class="tf" href="tel:+18776480111">877-648-0111</a></p>
+    </div>
+    <form id="qform" novalidate>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>What do you need?<select name="need"><option>Heat pump sales or installation</option><option>Heat pump service or deep clean</option><option>Air conditioning</option><option>Ventilation or air quality</option><option>Commercial HVAC</option><option>Commercial refrigeration</option><option>Something else</option></select></label>
+      <label>Anything we should know? (optional)<textarea name="msg" rows="4"></textarea></label>
+      <button class="btn btn-navy" type="submit">Send quote request</button>
+      <p class="demo-note">Demo form: nothing is sent or stored.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div><h2>AJW Mechanical</h2><p>89 Red Head Rd<br>Saint John, NB E2P 1K8</p></div>
+      <div><h2>Contact</h2><a href="tel:+15066480111">Local 506-648-0111</a><a href="tel:+18776480111">Toll-free 877-648-0111</a></div>
+      <div><h2>Jump to</h2><a href="#services">Services</a><a href="#how">How it works</a><a href="#quote">Free quote</a></div>
+    </div>
+    <div class="legal">
+      <p><strong>Demo redesign preview. Not affiliated with AJW Mechanical.</strong></p>
+      <p>Facts and photos come from ajwmechanical.ca (home, about, residential, commercial pages) and public listings (Google figures, Sept 2026). Photos and logo are the company's own, shown here for this preview only.</p>
+    </div>
+  </div>
+</footer>
+<a class="callbar" href="tel:+15066480111">Call (506) 648-0111</a>
+<script>
+document.getElementById('qform').addEventListener('submit',function(e){e.preventDefault();if(this.querySelector('.sent'))return;var p=document.createElement('p');p.className='sent';p.setAttribute('role','status');p.textContent='Thank you, this is a demo. On the real site, this is where the quote request would go. Nothing was sent.';this.appendChild(p);});
+</script>
+</body>
+</html>
